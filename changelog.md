@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Changelog
-nav_order: 4
+nav_order: 5
 last_modified_date: 2020-10-18T18:54:08+0000
 ---
 
