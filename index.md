@@ -4,7 +4,7 @@ title: Getting Started
 nav_order: 1
 description: "This page shows you what are the requirements of Elemental Menu and its basic concepts to help you get started quickly."
 permalink: /
-last_modified_date: 2020-10-18T17:54:08+0000
+last_modified_date: 2020-09-09T17:54:08+0000
 ---
 
 # Getting Started
@@ -33,9 +33,9 @@ Through out the documentation, I use [Hello Theme](https://elementor.com/hello-t
 
 For performance and security, Elemental Menu requires:
 
-* WordPress version 5.5 or greater.
+* WordPress version 5.6 or greater.
 * At least 512MB of [PHP memory limit](https://wordpress.org/support/article/editing-wp-config-php/#increasing-memory-allocated-to-php).
-* [Elementor Page Builder](https://elementor.com/?ref=17235) version 2.9.4 or greater.
+* [Elementor Page Builder](https://elementor.com/?ref=17235) version 3.3.0 or greater.
 * PHP version 7.2 or greater (PHP 7.4 or greater is recommended).
 * MySQL version 5.5 or greater (MySQL 5.7 or greater is recommended).
 
@@ -79,7 +79,7 @@ A Flyout Submenu is a submenu of a non-mega menu item and contains sub menu item
 
 Off-Canvas Panel is a panel which is hidden by default. By clicking on the menu toggle button, this panel will slide out (from left or right), cover entire screen with an overlay and temporarily block the page behind it from interaction:
 
-![Elementor Mega Menu Off-Canvas Panel]({{ '/assets/images/elementor-mega-menu-off-canvas-panel.webp' | absolute_url }})
+![Elementor Mega Menu Off-Canvas Panel]({{ '/assets/images/elementor-mega-menu-off-canvas-panel.gif' | absolute_url }})
 
 You can close the Off-Canvas panel by either clicking on anywhere outside the panel or the close/back button.
 
@@ -87,7 +87,7 @@ You can close the Off-Canvas panel by either clicking on anywhere outside the pa
 
 Dropdown Panel is a panel which is also hidden by default. By clicking on the menu toggle button, this panel will slide down as you can see in the image below. It does not cover entire screen or block the page behind it from interaction.
 
-![Elementor Mega Menu Dropdown Panel]({{ '/assets/images/elementor-mega-menu-dropdown-panel.webp' | absolute_url }})
+![Elementor Mega Menu Dropdown Panel]({{ '/assets/images/elementor-mega-menu-dropdown-panel.gif' | absolute_url }})
 
 You can close a Dropdown Panel by clicking on the menu toggle button only.
 
@@ -102,8 +102,6 @@ A Current Menu Item is a menu item linked to the page that is being viewed by an
 Paged Menu Header is the top section of a Mobile Menu displaying in "Paged" layout.
 
 ## 4. First steps
-
-Ok, you have installed the plugin successfully. Now,
 
 1. Create a menu by go to **Dashboard** > **Appearance** > **Menus** > **Create a new menu**
 2. Open your Elementor editor. (A page, a template...)

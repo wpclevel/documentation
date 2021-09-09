@@ -1,14 +1,14 @@
 ---
 layout: default
-title: Translate menus with WPML
+title: Multilingual Menus
 nav_order: 4
-last_modified_date: 2021-06-07T18:54:08+0000
+last_modified_date: 2021-09-09T17:45:08+0000
 ---
 
-# Translate menus with WPML plugin
+# Multilingual menus with WPML plugin
 {: .no_toc }
 
-Elemental Menu supports [WPML](https://wpml.org/) by default. You can easily create multi-language menus with Elemental Menu and WPML.
+Elemental Menu supports [WPML](https://wpml.org/) by default. You can easily create multilingual menus with Elemental Menu and WPML. **For a quick tutorial, please check out [this video](https://www.youtube.com/watch?v=Mf5x3Esikm0)**.
 
 **Table of Content**
 
@@ -19,7 +19,7 @@ Elemental Menu supports [WPML](https://wpml.org/) by default. You can easily cre
 
 Elemental Menu saves data of menu items by their unique IDs. Meanwhile, WPML creates different menu items with different IDs every time we translate a menu. It means that menu items of a translated menu can't access the data of the original menu items.
 
-So the idea is that **we don't translate menu items' data, we create different data for translated menu items**.
+So the idea is that **we don't translate menu items' data, we create different data for the translated menu items**.
 
 ## 2. Translate a Menu
 
