@@ -44,9 +44,9 @@ Currently, there's only one control which allows you to choose menu item icon in
 2. **Mega Submenu Fits To**: Select fullscreen width, container's width or a custom HTML element to sync the width and alignment of [the Mega Submenu]({{site.baseurl}}/#31-mega-submenu) with that element. If you inspect Elementor's HTML code, the options are based on this structure:
 ![mega panel fits to anatomy]({{ '/assets/images/mega-panel-fit-to-anatomy.png' | absolute_url }})
 
-4. **Fit-To Element**: When the "Mega Submenu Fits To" option is set to "Custom", you may use this option to use a custom HTML element instead of using the default options. **Please enter a valid CSS selector value!** Note that the DOM on the menu item editor is different from the actual DOM where the menu will be rendered. So, there may be notices about Fit-To element not found, just ignore it.
+4. **Fit-To Element** (Pro): When the "Mega Submenu Fits To" option is set to "Custom", you may use this option to use a custom HTML element instead of using the default options. **Please enter a valid CSS selector value!** Note that the DOM on the menu item editor is different from the actual DOM where the menu will be rendered. So, there may be notices about Fit-To element not found, just ignore it.
 5. **Mega Submenu Width**: If you want a fixed width, use this option. The position of the mega submenu will be calculated automatically to make sure everything is responsive.
-6. **Submenu Top Position**: This control is available when editing a menu item of a vertical menu. It's live, try it out if you're unsure how things work.
+6. **Submenu Top Position** (Pro): This control is available when editing a menu item of a vertical menu. It's live, try it out if you're unsure how things work.
 
 ### 4. Badge section
 
@@ -54,7 +54,7 @@ Currently, there's only one control which allows you to choose menu item icon in
 
 The controls are descriptive. Please try it out if you're not sure how things work. Note that Badge does not support global colors.
 
-### 5. Restriction section
+### 5. Restriction section (Pro)
 
 ![menu item Restriction]({{ '/assets/images/menu-item-restriction.png' | absolute_url }})
 
