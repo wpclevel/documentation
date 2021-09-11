@@ -5,10 +5,10 @@ nav_order: 4
 last_modified_date: 2021-09-09T17:45:08+0000
 ---
 
-# Multilingual menus with WPML plugin
+# Multilingual Menus With WPML
 {: .no_toc }
 
-Elemental Menu supports [WPML](https://wpml.org/) by default. You can easily create multilingual menus with Elemental Menu and WPML. **For a quick tutorial, please check out [this video](https://www.youtube.com/watch?v=Mf5x3Esikm0)**.
+Elemental Menu supports multilingual menus by default. In this article, we use [WPML](https://wpml.org/) as an example. **For a quick tutorial, please check out [this video](https://www.youtube.com/watch?v=Mf5x3Esikm0)**.
 
 **Table of Content**
 

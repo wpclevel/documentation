@@ -15,17 +15,6 @@ Through out the documentation, I use [Hello Theme](https://elementor.com/hello-t
 **Table of Content**
 
 1. Requirements
-2. Installation
-3. Terminologies
-    1. Mega Submenu
-    2. Flyout Submenu
-    3. Top Menu Bar, Top Level Submenu and Sub Level Submenu
-    4. Off-Canvas Panel
-    5. Overlay
-    6. Dropdown Panel
-    7. Current Menu Item
-    8. Paged Menu Header
-4. First steps
 {:toc}
 
 ## 1. Requirements

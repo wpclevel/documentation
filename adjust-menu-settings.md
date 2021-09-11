@@ -13,16 +13,6 @@ If you're familiar with Elementor, you will find out adjusting menu appearance i
 **Table of Content**
 
 1. Content tab
-    1. General section
-    2. Desktop Menu section
-    3. Mobile Menu section
-    4. Toggle Button section
-    5. Off-Canvas Close Button section
-2. Style tab
-    1. Desktop Menu section
-    2. Mobile Menu section
-    3. Toggle Button section
-3. Advanced tab
 {:toc}
 
 Once you have dragged-and-dropped the "Elemental Menu" widget into a column or a section, your screen may look like this:

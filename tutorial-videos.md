@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Tutorial Videos
-nav_order: 6
+nav_order: 7
 last_modified_date: 2020-10-18T18:54:08+0000
 ---
 

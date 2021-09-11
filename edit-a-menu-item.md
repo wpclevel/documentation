@@ -13,10 +13,6 @@ With smart context aware, Elemental Menu clones entire menu context when editing
 **Table of Content**
 
 1. General Settings section
-2. Icon section
-3. Mega section
-4. Badge section
-5. Restriction section
 {:toc}
 
 
@@ -56,10 +52,10 @@ Currently, there's only one control which allows you to choose menu item icon in
 
 ![menu item badge settings]({{ '/assets/images/menu-item-badge-section.png' | absolute_url }})
 
-The control labels in this section are descriptive. Please try it out if you're not sure how things work. Note that Badge does not support global colors.
+The controls are descriptive. Please try it out if you're not sure how things work. Note that Badge does not support global colors.
 
 ### 5. Restriction section
 
 ![menu item Restriction]({{ '/assets/images/menu-item-restriction.png' | absolute_url }})
 
-Use this control to limit users who can see the editing menu item.
+Use this control to restrict users who can see the editing menu item.
