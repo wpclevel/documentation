@@ -17,15 +17,14 @@ Through out the documentation, I use [Hello Theme](https://elementor.com/hello-t
 1. Requirements
 2. Installation
 3. Terminologies
-    1. WordPress Menu
-    2. Elementor Widget
-    3. Mega Submenu
-    4. Flyout Submenu
-    5. Top Menu Bar, Top Level Submenu and Sub Level Submenu
-    6. Off-Canvas Panel
-    7. Dropdown Panel
-    8. Current Menu Item
-    9. Paged Menu Header
+    1. Mega Submenu
+    2. Flyout Submenu
+    3. Top Menu Bar, Top Level Submenu and Sub Level Submenu
+    4. Off-Canvas Panel
+    5. Overlay
+    6. Dropdown Panel
+    7. Current Menu Item
+    8. Paged Menu Header
 4. First steps
 {:toc}
 
@@ -47,27 +46,19 @@ If you're new to WordPress plugin, please refer to WordPress codex's [installing
 
 ## 3. Terminologies
 
-### 3.1. WordPress Menu
-
-If you are new to WordPress, please check out [WordPress Menu User Guide](https://codex.wordpress.org/WordPress_Menu_User_Guide) to know how to interact with WordPress Menu System.
-
-### 3.2. Elementor Widget
-
-If you're new to [Elementor Page Builder](https://elementor.com/?ref=17235), please checkout [Elementor's Getting Started](https://elementor.com/getting-started/?ref=17235) to grab some basic ideas.
-
-### 3.3. Mega Submenu
+### 3.1. Mega Submenu
 
 A Mega Submenu is a submenu of a mega menu item:
 
 ![Elementor Mega Submenu]({{ '/assets/images/elemenentor-mega-submenu.png' | absolute_url }})
 
-### 3.4. Flyout Submenu
+### 3.2. Flyout Submenu
 
 A Flyout Submenu is a submenu of a non-mega menu item and contains sub menu items:
 
 ![Elementor Flyout Submenu]({{ '/assets/images/elementor-flyout-submenu.png' | absolute_url }})
 
-### 3.5. Top Menu Bar, Top Level Submenu and Sub Level Submenu
+### 3.3. Top Menu Bar, Top Level Submenu and Sub Level Submenu
 
 1. **Top Menu Bar** is the menu bar (either vertical or horizontal) which contains top level menu items.
 2. **Top Level Submenu** is a Mega Submenu or the very first Flyout Submenu.
@@ -75,27 +66,33 @@ A Flyout Submenu is a submenu of a non-mega menu item and contains sub menu item
 
 ![Elementor Submenu Hierarchy]({{ '/assets/images/elementor-submenu-hierarchy.png' | absolute_url }})
 
-### 3.6. Off-Canvas Panel
+### 3.4. Off-Canvas Panel
 
 Off-Canvas Panel is a panel which is hidden by default. By clicking on the menu toggle button, this panel will slide out (from left or right), cover entire screen with an overlay and temporarily block the page behind it from interaction:
 
-![Elementor Mega Menu Off-Canvas Panel]({{ '/assets/images/elementor-mega-menu-off-canvas-panel.gif' | absolute_url }})
+![Elemental Menu - Off-Canvas Panel]({{ '/assets/images/elementor-mega-menu-off-canvas-panel.gif' | absolute_url }})
 
 You can close the Off-Canvas panel by either clicking on anywhere outside the panel or the close/back button.
 
-### 3.7. Dropdown Panel
+### 3.5. Overlay
+
+Overlay is the mask layer which covers part of the page when a Mobile Menu is active. For example, the dark transparent layer below:
+
+![Elemental Menu - Overlay]({{ '/assets/images/elemental-menu--overlay.png' | absolute_url }})
+
+### 3.6. Dropdown Panel
 
 Dropdown Panel is a panel which is also hidden by default. By clicking on the menu toggle button, this panel will slide down as you can see in the image below. It does not cover entire screen or block the page behind it from interaction.
 
-![Elementor Mega Menu Dropdown Panel]({{ '/assets/images/elementor-mega-menu-dropdown-panel.gif' | absolute_url }})
+![Elemental Menu - Dropdown Panel]({{ '/assets/images/elementor-mega-menu-dropdown-panel.gif' | absolute_url }})
 
 You can close a Dropdown Panel by clicking on the menu toggle button only.
 
-### 3.8. Current Menu Item
+### 3.7. Current Menu Item
 
 A Current Menu Item is a menu item linked to the page that is being viewed by an user.
 
-### 3.9. Paged Menu Header
+### 3.8. Paged Menu Header
 
 ![paged menu header]({{ '/assets/images/paged-menu-header.png' | absolute_url }})
 

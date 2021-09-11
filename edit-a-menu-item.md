@@ -20,19 +20,19 @@ With smart context aware, Elemental Menu clones entire menu context when editing
 {:toc}
 
 
-To start editing a menu item, **hover over the menu item** you want to edit and **click on “Edit Item” button**. A menu item editor will show up with original menu context like this:
+To start editing a menu item, **hover over the menu item** you want to edit and **click on “Edit Item” button**. A menu item editor will show up with the original menu context like this:
 
-![start editing a menu item]({{ '/assets/images/start-editing-a-menu-item.webp' | absolute_url }})
+![start editing a menu item]({{ '/assets/images/start-editing-a-menu-item.gif' | absolute_url }})
 
-Then, click on the **Settings icon** at the bottom left (bottom right for RTL languages) to access menu item settings and start editing.
+If you don't see the controls on the left side, click on the **Settings icon** at the bottom left (bottom right for RTL languages) to access the controls.
 
 ![menu item edit screen]({{ '/assets/images/menu-item-edit-screen.png' | absolute_url }})
 
 ### 1. General Settings section
 
-![menu item general settings]({{ '/assets/images/edit-item-general-settings.png' | absolute_url }})
+![menu item general settings]({{ '/assets/images/elemental-menu--item-general-controls.png' | absolute_url }})
 
-This section contains general settings for the editing menu item. The control labels are descriptive. Try it yourself to see how things work.
+The controls are descriptive. You may try it out to see how things work.
 
 ### 2. Icon section
 
