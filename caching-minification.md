@@ -8,7 +8,9 @@ last_modified_date: 2021-09-09T17:45:08+0000
 # Caching & Minification
 {: .no_toc }
 
-There're a few issues you might have when using Elemental Menu with caching plugins. In this article, we use WP-Rocket as an example.
+Elemental Menu works well with all caching & minification plugins out there.
+
+There're a few issues you might meet when using Elemental Menu with a caching plugin. In this article, we use WP-Rocket as an example.
 
 **Table of Content**
 
@@ -29,24 +31,22 @@ So, to fix the issue, make sure that you enable separate cache files for Mobile.
 
 This often happens when you enabled "Delay JavaScript execution", either via WP-Rocket or a plugin like [Flying Scripts plugin](https://wordpress.org/plugins/flying-scripts/):
 
-![WP-Rocket - delay javascript execution]({{ '/assets/images/p-rocket--delay-js.png' | absolute_url }})
+![WP-Rocket - delay javascript execution](https://static.wpclevel.com/img/wp-rocket-delaying-js-execution.png)
 
 To fix the issue:
 
 1. Add the following script into the footer of your theme (before the closing `</body>` tag).
 ```html
-<script id="elemental-menu-bypass-delay">
-    function showElementalMenu(a) {
-        a.stopImmediatePropagation();
-        let b = document.querySelector(".emm14"), c = document.querySelector(".emm15");
-        a.currentTarget.setAttribute("aria-pressed", !0);
-        a.currentTarget.setAttribute("aria-expanded", !0);
-        a.currentTarget.classList.add("emm57");
-        c.classList.add("emm52");
-        b.style.display = "block";
-        a.currentTarget.removeEventListener("click", showElementalMenu, !0);
+<script id="showElementalMenu">
+    function showElementalMenu(d){
+        if(!elementorFrontend.elementsHandler)return setTimeout(()=>d.target.closest(".emm13").click(),100);
+        d.stopImmediatePropagation();
+        let a=document.querySelector(".emm14"),b=document.querySelector(".emm15");
+        d.currentTarget.setAttribute("aria-pressed",!0),d.currentTarget.setAttribute("aria-expanded",!0),d.currentTarget.classList.add("emm57"),b.classList.add("emm52"),a.style.display="block",d.currentTarget.removeEventListener("click",showElementalMenu,!0)
     }
-    window.addEventListener("DOMContentLoaded", () => document.querySelector(".emm13").addEventListener("click", showElementalMenu, !0));
+    window.addEventListener("DOMContentLoaded",()=>document.querySelector(".emm13").addEventListener("click",showElementalMenu,!0));
 </script>
 ```
-2. Exclude the `elemental-menu-bypass-delay` script from delaying execution.
+2. Exclude the `showElementalMenu` script from minification:
+
+![WP-Rocket - excluded inine js](https://static.wpclevel.com/img/wp-rocket-combine-js.png)
