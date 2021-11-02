@@ -36,15 +36,27 @@ This often happens when you enabled "Delay JavaScript execution", either via WP-
 To fix the issue:
 
 1. Add the following script into the footer of your theme (before the closing `</body>` tag).
-```html
+```js
 <script id="showElementalMenu">
-    function showElementalMenu(d){
-        if(!elementorFrontend.elementsHandler)return setTimeout(()=>d.target.closest(".emm13").click(),100);
-        d.stopImmediatePropagation();
-        let a=document.querySelector(".emm14"),b=document.querySelector(".emm15");
-        d.currentTarget.setAttribute("aria-pressed",!0),d.currentTarget.setAttribute("aria-expanded",!0),d.currentTarget.classList.add("emm57"),b.classList.add("emm52"),a.style.display="block",d.currentTarget.removeEventListener("click",showElementalMenu,!0)
-    }
-    window.addEventListener("DOMContentLoaded",()=>document.querySelector(".emm13").addEventListener("click",showElementalMenu,!0));
+ function showElementalMenu(d){
+     if(typeof elementorFrontend === "undefined" || !elementorFrontend.elementsHandler) {
+		 setTimeout(() => d.target.closest(".emm13").click(), 100);
+		 return;
+	 }
+     d.stopImmediatePropagation();
+     let a = document.querySelector(".emm14"),
+		 b = document.querySelector(".emm15");
+     d.currentTarget.setAttribute("aria-pressed", !0);
+	 d.currentTarget.setAttribute("aria-expanded", !0);
+	 d.currentTarget.classList.add("emm57");
+	 b.classList.add("emm52");
+	 a.style.display="block";
+	 d.currentTarget.removeEventListener("click", showElementalMenu, !0);
+ }
+ window.addEventListener("DOMContentLoaded", () => {
+	 let toggleBtn = document.querySelector(".emm13");
+	 toggleBtn && toggleBtn.addEventListener("click", showElementalMenu, !0);
+ });
 </script>
 ```
 2. Exclude the `showElementalMenu` script from minification:
