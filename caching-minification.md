@@ -1,16 +1,16 @@
 ---
 layout: default
-title: Caching & Minification
+title: Caching & Optimization
 nav_order: 5
-last_modified_date: 2021-09-09T17:45:08+0000
+last_modified_date: 2021-12-01T17:45:08+0000
 ---
 
-# Caching & Minification
+# Caching & Optimization
 {: .no_toc }
 
-Elemental Menu works well with all caching & minification plugins out there.
+Elemental Menu was developed with performance in mind. Everything is well optimized.
 
-There're a few issues you might meet when using Elemental Menu with a caching plugin. In this article, we use WP-Rocket as an example.
+There're a few issues you might have when using Elemental Menu with a caching plugin. In this document, we use WP-Rocket as an example.
 
 **Table of Content**
 
@@ -19,46 +19,35 @@ There're a few issues you might meet when using Elemental Menu with a caching pl
 
 ## 1. Mobile Menu not showing
 
-This often happens when you enabled ["Disable Double Rendering"](/adjust-menu-settings/#11-general-section) but don't enable "Separate cache files for mobile devices" on WP-Rocket:
+This often happens when you enabled ["Disable Double Rendering"](/adjust-menu-settings/#11-general-section) but didn't enable "Separate cache files for mobile devices" on WP-Rocket:
 
-![WP-Rocket - Separate cache files for mobile devices]({{ '/assets/images/wp-rocket-separate-mobile-cache.png' | absolute_url }})
+![WP-Rocket - Separate cache files for mobile devices]({{ '/assets/images/wp-rocket-separate-mobile-cache.png' | relative_url }})
 
 As we mentioned before, when "Disable Double Rendering" enabled, menu will be rendered based on users' device, not the viewport. Meanwhile, if "Separate cache files for mobile devices" is not enabled, WP-Rocket only caches Desktop version of Elemental Menu.
 
 So, to fix the issue, make sure that you enable separate cache files for Mobile.
 
-## 2. Toggle Button not working
+## 2. Toggle Button not working (Double clicks issue)
 
-This often happens when you enabled "Delay JavaScript execution", either via WP-Rocket or a plugin like [Flying Scripts plugin](https://wordpress.org/plugins/flying-scripts/):
+You may read a detailed article explaining the root cause and solutions [here](https://wpclevel.com/blog/2021/11/how-to-fix-menu-toggle-double-clicks-issue.html).
+
+Basically, this often happens when you enabled "Delay JavaScript execution", either via a caching plugin or a plugin like [Flying Scripts plugin](https://wordpress.org/plugins/flying-scripts/). And while being delayed, there's no script to handle the very first user interaction.
 
 ![WP-Rocket - delay javascript execution](https://static.wpclevel.com/img/wp-rocket-delaying-js-execution.png)
 
 To fix the issue:
 
-1. Add the following script into the footer of your theme (before the closing `</body>` tag).
+First, copy and paste the following script into your theme footer (before the closing `</body>` tag).
+
 ```js
-<script id="showElementalMenu">
- function showElementalMenu(d){
-     if(typeof elementorFrontend === "undefined" || !elementorFrontend.elementsHandler) {
-		 setTimeout(() => d.target.closest(".emm13").click(), 100);
-		 return;
-	 }
-     d.stopImmediatePropagation();
-     let a = document.querySelector(".emm14"),
-		 b = document.querySelector(".emm15");
-     d.currentTarget.setAttribute("aria-pressed", !0);
-	 d.currentTarget.setAttribute("aria-expanded", !0);
-	 d.currentTarget.classList.add("emm57");
-	 b.classList.add("emm52");
-	 a.style.display="block";
-	 d.currentTarget.removeEventListener("click", showElementalMenu, !0);
- }
- window.addEventListener("DOMContentLoaded", () => {
-	 let toggleBtn = document.querySelector(".emm13");
-	 toggleBtn && toggleBtn.addEventListener("click", showElementalMenu, !0);
- });
+<script id="timingDelayExecution">
+// 500 milliseconds after a page loaded, trigger a fake user interaction.
+if ('ontouchstart' in window || navigator.maxTouchPoints > 0 || navigator.msMaxTouchPoints > 0) {
+	window.onload = () => setTimeout(() => window.dispatchEvent(new Event('touchend')), 500); // 500 milliseconds
+}
 </script>
 ```
-2. Exclude the `showElementalMenu` script from minification:
 
-![WP-Rocket - excluded inine js](https://static.wpclevel.com/img/wp-rocket-combine-js.png)
+Then, exclude the `timingDelayExecution` script from Delay JavaScript Execution:
+
+![WP-Rocket - excluded timingDelayExecution script](https://static.wpclevel.com/img/timing-delay-js-execution.png)

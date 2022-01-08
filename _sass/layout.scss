@@ -7,8 +7,6 @@
     display: flex;
     flex-wrap: wrap;
     background-color: $sidebar-color;
-    padding-top: $gutter-spacing-sm;
-    padding-bottom: $gutter-spacing-sm;
     padding-right: 0;
     @include mq(md) {
         flex-wrap: nowrap;
@@ -125,8 +123,7 @@
 
 .site-branding {
     .logo img {
-        max-height: 50px !important;
-        width: auto !important;
+        max-width: 40px !important;
     }
     .titles {
         margin-left: $sp-4;

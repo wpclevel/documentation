@@ -40,9 +40,22 @@ layout: table_wrappers
     </symbol>
   </svg>
 
+  <!-- Sidebar -->
   <aside class="side-bar">
     <div class="site-header">
-      <a href="{{ '/' | absolute_url }}" class="site-title lh-tight">{% include title.html %}</a>
+      <a href="{{ '/' | relative_url }}" class="site-title lh-tight">
+        {% if site.logo %}
+            <div class="site-branding d-flex flex-v-center">
+                <div class="logo d-flex flex-v-center"><img width="40" src="{{ '/assets/images/logo.png' | relative_url }}" alt="{{ site.title }}"></div>
+                <div class="titles d-flex flex-col">
+                    <span class="title">Documentaion</span>
+                    <span class="version">Version {{ site.version }}</span>
+                </div>
+            </div>
+        {% else %}
+            {{ site.title }}
+        {% endif %}
+      </a>
       <a href="#" id="menu-button" class="site-button">
         <svg viewBox="0 0 24 24" class="icon"><use xlink:href="#svg-menu"></use></svg>
       </a>
@@ -50,28 +63,24 @@ layout: table_wrappers
     <nav role="navigation" aria-label="Main" id="site-nav" class="site-nav">
       {% include nav.html %}
     </nav>
-    <footer class="site-footer">
+    <div class="site-footer">
       Copyright &copy; {{ 'now' | date: "%Y" }} <a href="https://wpclevel.com" target="_blank">WP Clevel</a>
-    </footer>
+    </div>
   </aside>
+  <!-- /Sidebar -->
+
+  <!-- Sitemain -->
   <div class="main" id="top">
     <div id="main-content-wrap" class="main-content-wrap">
-      {% unless page.url == "/" %}
-        {% if page.parent %}
-          <nav aria-label="Breadcrumb" class="breadcrumb-nav">
-            <ol class="breadcrumb-nav-list">
-              {% if page.grand_parent %}
-                <li class="breadcrumb-nav-list-item"><a href="{{ first_level_url }}">{{ page.grand_parent }}</a></li>
-                <li class="breadcrumb-nav-list-item"><a href="{{ second_level_url }}">{{ page.parent }}</a></li>
-              {% else %}
-                <li class="breadcrumb-nav-list-item"><a href="{{ first_level_url }}">{{ page.parent }}</a></li>
-              {% endif %}
-              <li class="breadcrumb-nav-list-item"><span>{{ page.title }}</span></li>
-            </ol>
-          </nav>
-        {% endif %}
-      {% endunless %}
-      <div id="main-content" class="main-content" role="main">
+      <nav aria-label="Breadcrumb" class="breadcrumb-nav">
+        <ol class="breadcrumb-nav-list">
+            <li class="breadcrumb-nav-list-item"><a href="https://wpclevel.com">WP Clevel</a></li>
+            <li class="breadcrumb-nav-list-item"><a href="https://wpclevel.com/docs">Docs</a></li>
+            <li class="breadcrumb-nav-list-item"><a href="https://wpclevel.com/docs/{{ site.name }}">{{ site.title }}</a></li>
+            <li class="breadcrumb-nav-list-item"><span>{{ page.title }}</span></li>
+        </ol>
+      </nav>
+      <main id="main-content" class="main-content" role="main">
         {% if site.heading_anchors != false %}
           {% include vendor/anchor_headings.html html=content beforeHeading="true" anchorBody="<svg viewBox=\"0 0 16 16\" aria-hidden=\"true\"><use xlink:href=\"#svg-link\"></use></svg>" anchorClass="anchor-heading" %}
         {% else %}
@@ -85,22 +94,25 @@ layout: table_wrappers
             {%- assign children_list = pages_list | where: "parent", page.title | where: "grand_parent", page.parent -%}
             {% for child in children_list %}
               <li>
-                <a href="{{ child.url | absolute_url }}">{{ child.title }}</a>{% if child.summary %} - {{ child.summary }}{% endif %}
+                <a href="{{ child.url | relative_url }}">{{ child.title }}</a>{% if child.summary %} - {{ child.summary }}{% endif %}
               </li>
             {% endfor %}
           </ul>
         {% endif %}
 
-          <hr>
-          <footer>
-            {% if site.last_edit_timestamp and site.last_edit_time_format and page.last_modified_date %}
-              <p class="text-small text-grey-dk-000 mb-0 mr-2">
-                Last modified: <span class="d-inline-block">{{ 'now' | date: site.last_edit_time_format }}</span>.
-              </p>
-            {% endif %}
-          </footer>
-      </div>
+        <hr>
+        <div>
+        {% if site.last_edit_timestamp and site.last_edit_time_format and page.last_modified_date %}
+          <p class="text-small text-grey-dk-000 mb-0 mr-2">
+            Last modified: <span class="d-inline-block">{{ 'now' | date: site.last_edit_time_format }}</span>.
+          </p>
+        {% endif %}
+        </div>
+      </main>
     </div>
   </div>
+  <!-- /Sitemain -->
+
+  <footer><a class="back-to-top-btn" href="#top" title="Back to the top">&#128285;</a></footer>
 </body>
 </html>

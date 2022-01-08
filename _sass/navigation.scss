@@ -154,16 +154,10 @@
 }
 
 // Breadcrumb nav
-
-.breadcrumb-nav {
-  @include mq(md) {
-    margin-top: -$sp-4;
-  }
-}
-
 .breadcrumb-nav-list {
   padding-left: 0;
-  margin-bottom: $sp-3;
+  margin-bottom: $sp-7;
+  margin-top: $sp-2;
   list-style: none;
 }
 
@@ -177,10 +171,10 @@
 
   &::after {
     display: inline-block;
-    margin-right: $sp-2;
-    margin-left: $sp-2;
+    margin-right: $sp-1;
+    margin-left: $sp-1;
     color: $grey-dk-000;
-    content: "/";
+    content: "»";
   }
 
   &:last-child {
@@ -188,4 +182,15 @@
       content: "";
     }
   }
+}
+
+.back-to-top-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 10px;
+    border-radius: 20px;
+    background-color: rgba(39,21,250,0.08);
+    box-shadow: 0px 3px 10px -3px rgba(0,0,0,0.2);
+    z-index: 999;
 }

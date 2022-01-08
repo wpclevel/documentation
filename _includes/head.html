@@ -6,9 +6,40 @@
     <meta name="description" content="{{ page.description }}">
     {% endif %}
     <link rel="preconnect" href="https://fonts.gstatic.com">
-    <link rel="shortcut icon" type="image/png" href="{{ '/assets/images/favicon.png' | absolute_url }}">
+    <link rel="shortcut icon" type="image/png" href="{{ '/assets/images/favicon.png' | relative_url }}">
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@400;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://static.wpclevel.com/css/docs.min.css">
     <script type="text/javascript" src="https://static.wpclevel.com/js/docs.min.js"></script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "WP Clevel",
+                "item": "https://wpclevel.com"
+            },
+            {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Documentation",
+                "item": "https://wpclevel.com/docs"
+            },
+            {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "{{ site.title }}",
+                "item": "https://wpclevel.com/docs/{{ site.name }}"
+            },
+            {
+                "@type": "ListItem",
+                "position": 4,
+                "name": "{{ page.title }}"
+            }
+        ]
+    }
+    </script>
 </head>

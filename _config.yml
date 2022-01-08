@@ -15,10 +15,9 @@
 # in the templates via {{ site.myvariable }}.
 title: Elemental Menu
 description: Documentaion for Elemental Menu plugin.
-baseurl: "" # the subpath of your site, e.g. /blog
-url: "" # the base hostname & protocol for your site, e.g. http://example.com
-name: Elemental Menu
-version: 2.0.0
+baseurl: "/docs/elemental-menu" # the subpath of your site, e.g. /blog
+name: elemental-menu
+version: 2.0
 permalink: pretty
 exclude: ["node_modules/", "*.gemspec", "*.gem", "Gemfile", "Gemfile.lock", "package.json", "package-lock.json",  "script/", "LICENSE.txt", "lib/", "bin/", "README.md", "Rakefile"]
 
