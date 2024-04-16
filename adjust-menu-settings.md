@@ -31,7 +31,7 @@ The "Content" tab contains sections with controls which allow you to control how
 
 1. **Menu**: Select the menu you want to display.
 2. **Hide Button Outline**: Enable to hide the "blue" border around an active button. Enable this may cause accessibility issue for keyboard users.
-3. **Disable Double Rendering**: By default, two separate menus will be rendered: one for Desktop and one for Tablet & Mobile. If this option enabled, only one menu will be rendered based on users' device instead of the viewport width.
+3. **Disable Double Rendering**: By default, two separate menus will be rendered: one for Desktop and one for Tablet & Mobile. If this option enabled, only one menu will be rendered based on real users' device instead of the viewport width. For more info, you may read [this article](https://wpclevel.com/blog/2021/04/whats-news-in-elemental-menu-version-1.0.7.html#disable-double-rendering).
 
 ### 1.2. Desktop Menu section
 
@@ -59,7 +59,7 @@ The controls are descriptive and every control is live. If you're unsure, try it
 There're a few things you might not understand:
 
 1. **Breakpoint** == **None**: When you set "Breakpoint" to "None", Mobile Menu will be displayed on every screen. This is really helpful when you want to display a Mobile Menu on Desktop.
-2. **Default Heading Type**: The content type of the default heading of the [paged menu header](/docs/elemental-menu/#39-paged-menu-header). This control is available if "Paged" layout selected. 
+2. **Default Heading Type**: The content type of the default heading of the [paged menu header](/docs/elemental-menu/#39-paged-menu-header). This control is available if "Paged" layout selected.
 3. **Disable Auto-Toggle**: By default, when you touch on any place on the screen, an expanded submenu will be collapsed automatically. To stop that behavior, just enable this control.
 4. **Disable Auto-Focus**: By default, an overflow submenu will be scrolled into view automatically. If "Auto-Focus" disabled, users have to manually scroll to view the overflow part:
 
