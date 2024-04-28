@@ -2,15 +2,15 @@
 layout: default
 title: Caching & Optimization
 nav_order: 5
-last_modified_date: 2021-12-01T17:45:08+0000
+last_modified_date: 2024-04-28T16:08:08+0000
 ---
 
 # Caching & Optimization
 {: .no_toc }
 
-Elemental Menu was developed with performance in mind. Everything is well optimized.
+Elemental Menu has been developed with performance in mind. Everything is well optimized. Nothing to worry about.
 
-There're a few issues you might have when using Elemental Menu with a caching plugin. In this document, we use WP-Rocket as an example.
+There're two UX issues you might have when using Elemental Menu with a caching plugin. In this document, we use WP-Rocket as an example.
 
 **Table of Content**
 
@@ -19,13 +19,13 @@ There're a few issues you might have when using Elemental Menu with a caching pl
 
 ## 1. Mobile Menu not showing
 
-This often happens when you enabled ["Disable Double Rendering"](/adjust-menu-settings/#11-general-section) but didn't enable "Separate cache files for mobile devices" on WP-Rocket:
+This often happens when you enabled "Disable Double-Rendering" but didn't enable "Separate cache files for mobile devices" on WP-Rocket:
 
 ![WP-Rocket - Separate cache files for mobile devices]({{ '/assets/images/wp-rocket-separate-mobile-cache.png' | relative_url }})
 
-As we mentioned before, when "Disable Double Rendering" enabled, menu will be rendered based on users' device, not the viewport. Meanwhile, if "Separate cache files for mobile devices" is not enabled, WP-Rocket only caches Desktop version of Elemental Menu.
+When "Disable Double-Rendering" enabled, menu will be rendered based on real users' device, not the screen width. Meanwhile, if "Separate cache files for mobile devices" is not enabled, WP-Rocket only caches Desktop Menu.
 
-So, to fix the issue, make sure that you enable separate cache files for Mobile.
+So, to fix the issue, make sure that you enable "Separate cache files for mobile devices".
 
 ## 2. Toggle Button not working (Double clicks issue)
 
@@ -51,3 +51,5 @@ if ('ontouchstart' in window || navigator.maxTouchPoints > 0 || navigator.msMaxT
 Then, exclude the `timingDelayExecution` script from Delay JavaScript Execution:
 
 ![WP-Rocket - excluded timingDelayExecution script](https://static.wpclevel.com/img/timing-delay-js-execution.png)
+
+That's it!

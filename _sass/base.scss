@@ -59,7 +59,8 @@ h2 {
     border-bottom: 1px solid #eee;
 }
 
-h3 + p > img {
+h3+p>img,
+h4+p>img {
     max-width: 300px;
 }
 
@@ -98,15 +99,15 @@ pre {
 li {
     margin: 0.25rem 0;
 
-    > img {
+    >img {
         max-width: 300px;
     }
 
-    > p {
+    >p {
         margin-top: 0;
         margin-bottom: 0;
 
-        > img {
+        >img {
             margin-top: 0.5rem;
         }
     }
