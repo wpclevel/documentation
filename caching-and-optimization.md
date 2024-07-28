@@ -1,37 +1,27 @@
 ---
 layout: default
 title: Caching & Optimization
-nav_order: 5
-last_modified_date: 2024-04-28T16:08:08+0000
+nav_order: 6
+last_modified_date: 2024-07-27T16:08:08+0000
 ---
 
 # Caching & Optimization
 {: .no_toc }
 
-Elemental Menu has been developed with performance in mind. Everything is well optimized. Nothing to worry about.
+Mortar Menu has been developed with performance in mind. Everything is well optimized.
 
-There're two UX issues you might have when using Elemental Menu with a caching plugin. In this document, we use WP-Rocket as an example.
+There's one issue you might have when using Mortar Menu with a caching plugin. In this document, we use WP-Rocket as an example.
 
 **Table of Content**
 
-1. Mobile Menu not showing
+1. Toggle Button not working (Double clicks issue)
 {:toc}
 
-## 1. Mobile Menu not showing
-
-This often happens when you enabled "Disable Double-Rendering" but didn't enable "Separate cache files for mobile devices" on WP-Rocket:
-
-![WP-Rocket - Separate cache files for mobile devices]({{ '/assets/images/wp-rocket-separate-mobile-cache.png' | relative_url }})
-
-When "Disable Double-Rendering" enabled, menu will be rendered based on real users' device, not the screen width. Meanwhile, if "Separate cache files for mobile devices" is not enabled, WP-Rocket only caches Desktop Menu.
-
-So, to fix the issue, make sure that you enable "Separate cache files for mobile devices".
-
-## 2. Toggle Button not working (Double clicks issue)
+## 1. Toggle Button not working (Double clicks issue)
 
 You may read a detailed article explaining the root cause and solutions [here](https://wpclevel.com/blog/2021/11/how-to-fix-menu-toggle-double-clicks-issue.html).
 
-Basically, this often happens when you enabled "Delay JavaScript execution", either via a caching plugin or a plugin like [Flying Scripts plugin](https://wordpress.org/plugins/flying-scripts/). And while being delayed, there's no script to handle the very first user interaction.
+Basically, this often happens when you enabled "Delay JavaScript execution". And while being delayed, there's no script to handle the very first user interaction.
 
 ![WP-Rocket - delay javascript execution](https://static.wpclevel.com/img/wp-rocket-delaying-js-execution.png)
 

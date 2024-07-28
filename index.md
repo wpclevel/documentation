@@ -2,15 +2,13 @@
 layout: default
 title: Getting Started
 nav_order: 1
-description: "This page shows you what are the requirements of Elemental Menu and its basic concepts to help you get started quickly."
+description: "This document tells you the requirements of Mortar Menu and its basic concepts to help you get started quickly."
 permalink: /
-last_modified_date: 2020-09-09T17:54:08+0000
+last_modified_date: 2024-09-09T17:54:08+0000
 ---
 
 # Getting Started
 {: .no_toc }
-
-Throughout the documentation, we use [Hello Theme](https://wordpress.org/themes/hello-elementor/) and Elementor's Light UI.
 
 **Table of Content**
 
@@ -19,95 +17,90 @@ Throughout the documentation, we use [Hello Theme](https://wordpress.org/themes/
 
 ## 1. Requirements
 
-All you need is an active installation of the Elementor plugin.
+All you need is an active installation of the Bricks Builder version 1.9.5 or greater.
 
 ## 2. Installation
 
 If you're familiar with installing a WordPress plugin, just go ahead with the standard routine.
 
-If you're new to WordPress, please refer to WordPress codex's [installing plugins](https://wordpress.org/support/article/managing-plugins/#installing-plugins) instruction to know how to install a plugin.
+If you're new to WordPress, please refer to [WordPress codex's instruction](https://wordpress.org/support/article/managing-plugins/#installing-plugins) to know how to install a plugin.
 
 ## 3. Terminologies
 
-### 3.1. Mega Item and Mega Menu
+### 3.1. Mega Menu
 
-A Mega Item is a menu item which has a [mega submenu](#32-mega-submenu)
+A Mega Menu is a whole menu which has menu item(s) and at least one [Mega Item](#32-mega-item).
 
-A Mega Menu is a whole menu containing menu items and at least one mega menu item.
+### 3.2. Mega Item
 
-### 3.2. Mega Submenu
+A Mega Item is a parent menu item which has a [Mega Submenu](#33-mega-submenu)
 
-A Mega Submenu is the submenu of a mega item:
+### 3.3. Mega Submenu
 
-![Elementor Mega Submenu]({{ '/assets/images/elemenentor-mega-submenu.png' | relative_url }})
+A Mega Submenu is a submenu which can contain any kind of content, not just menu items:
 
-### 3.3. Normal Submenu
+![A Mega Submenu]({{ '/assets/images/mega-submenu.png' | relative_url }})
 
-A Normal Submenu is a submenu which only contains the standard submenu items:
+### 3.4. Normal Submenu
 
-![Elementor Normal Submenu]({{ '/assets/images/normal-submenu.jpg' | relative_url }})
+A Normal Submenu is a submenu which contains the standard menu items only:
 
-### 3.4. Top Menu Bar, Top-Level Submenu and Sub-Level Submenu
+![A Normal Submenu]({{ '/assets/images/normal-submenu.png' | relative_url }})
 
-1. **Top Menu Bar** is the container (either vertical or horizontal) which contains the [top-level menu items](#35-top-level-items-submenu-items-icon-badge--item-label).
-2. **Top-Level Submenu** is either a Mega Submenu or the very first Normal Submenu.
-3. **Sub-Level Submenu** is a submenu of a submenu, regardless its level.
+### 3.5. Top-Level Submenu & Sub-Level Submenu
 
-![Elementor Submenu Hierarchy]({{ '/assets/images/elementor-submenu-hierarchy.png' | relative_url }})
+1. Top-Level Submenu is either a Mega Submenu or the very first Normal Submenu.
+3. Sub-Level Submenu is a submenu of a submenu, regardless its level.
 
-### 3.5. Top-Level Items, Submenu Items, Icon, Badge & Item Label
+![Submenu Hierarchy]({{ '/assets/images/submenu-hierarchy.png' | relative_url }})
 
-Below image illustrate the terms:
+### 3.6. Top-Level Items & Sub-Level Items
 
-![Elementor Submenu Hierarchy]({{ '/assets/images/misc-terms.jpg' | relative_url }})
+Below image illustrates the terms:
 
-### 3.6. Off-Canvas Panel
+![Menu Item Hierarchy]({{ '/assets/images/item-hierarchy.png' | relative_url }})
 
-Off-Canvas Panel is a panel which is hidden by default. By clicking on the menu toggle button, this panel will slide out (from left or right), cover entire screen with an overlay and temporarily block the page behind it from interaction:
+### 3.7. Icon, Badge, Item Label & Submenu Indicator
 
-![Elemental Menu - Off-Canvas Panel]({{ '/assets/images/elementor-mega-menu-off-canvas-panel.gif' | relative_url }})
+Below image illustrates the terms:
 
-You can close the Off-Canvas panel by either clicking on anywhere outside the panel or the close/back button.
+![Icon, Badge & Item Label]({{ '/assets/images/basic-terms.png' | relative_url }})
 
-### 3.7. Overlay
+### 3.8. Canvas & Overlay
 
-Overlay is the mask layer which covers part of the page when a Mobile Menu is active. For example, the dark transparent layer below:
+1. Canvas Panel is a panel which is hidden by default. By clicking on the menu toggle button, this panel will appear, covers entire screen with an overlay and temporarily block the page behind it from interaction:
 
-![Elemental Menu - Overlay]({{ '/assets/images/elemental-menu--overlay.png' | relative_url }})
+2. Overlay is the mask layer which covers part of the page when a Menu is active. For example, the dark transparent layer below:
 
-### 3.8. Dropdown Panel
+![Canvas and Overlay]({{ '/assets/images/canvas-and-overlay.png' | relative_url }})
+
+### 3.10. Dropdown Panel
 
 Dropdown Panel is a panel which is also hidden by default. By clicking on the menu toggle button, this panel will drop down as you can see in the image below. It does not cover entire screen or block the page behind it from interaction.
 
-![Elemental Menu - Dropdown Panel]({{ '/assets/images/elementor-mega-menu-dropdown-panel.gif' | relative_url }})
+<video type="video/webm" src="{{ '/assets/images/dropdown.webm' | relative_url }}" width="100%" height="auto" autoplay muted loop playsinline preload="true"></video>
 
 You can close a Dropdown Panel by clicking on the menu toggle button only.
 
-### 3.9. Current Menu Item
+### 3.11. Menu Header
 
-A Current Menu Item is a menu item linked to the page that is being viewed by an user.
+Menu Header is the top section of a Mobile Menu displaying in "Paged" layout.
 
-### 3.10. Paged Menu Header
+![paged menu header]({{ '/assets/images/menu-header.png' | relative_url }})
 
-![paged menu header]({{ '/assets/images/paged-menu-header.png' | relative_url }})
+### 3.12. Initial Bubble
 
-Paged Menu Header is the top section of a Mobile Menu displaying in "Paged" layout.
-
-### 3.11. Initial Bubble
-
-It's the rounded shape around the Toggle Button when you select "Fullscreen" layout on Mobile with "Bubble Up" entrance animation.
+It's the circle behind the Toggle Button when you select "Fullscreen" layout with "Bubble" entrance animation of the Off-Canvas.
 
 ![the initial bubble]({{ '/assets/images/initial-bubble.png' | relative_url }})
 
 ## 4. First steps
 
-1. Create a WordPress menu on the **Dashboard** > **Appearance** > **Menus** screen.
-2. Open your Elementor editor. (A page, a template...)
-3. Enter "menu" on the search box of the Elementor Elements Panel.
-![searching for elementor mega menu widget]({{ '/assets/images/elementor-search-for-mega-menu.png' | relative_url }})
-4. Drag and drop the "Elemental Menu" widget into the location you want.
-5. From "Menu" control on the General section, select the menu you just created at the step 1.
-![selecting a menu to edit]({{ '/assets/images/elementor-select-menu.png' | relative_url }})
-6. Save the document.
+1. On the builder, search for "mortar" keyword, you will see three elements like this:
+![searching for mortar menu element]({{ '/assets/images/search-for-mortar-menu.png' | relative_url }})
+2. Add the "Mortar Menu" element into the location you want.
+3. Add some menu items to the Mortar Menu element.
+![selecting a menu to edit]({{ '/assets/images/add-some-items.png' | relative_url }})
+4. Save the document.
 
-That's all to get started with the plugin. Let's move to the next topic: [Adjust Menu Appearance]({{ '/adjust-menu-settings' | relative_url }})
+That's all to get started. Let's move to the next topic: [Adjust Menu Appearance]({{ '/adjust-menu-appearance' | relative_url }})

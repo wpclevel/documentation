@@ -2,20 +2,43 @@
 layout: default
 title: Edit A Menu Item
 nav_order: 3
-last_modified_date: 2024-04-28T10:08:08+0000
+last_modified_date: 2024-07-27T10:08:08+0000
 ---
 
 # Edit A Menu Item
-{: .no_toc}
+{: .no_toc }
 
-With smart context aware, Elemental Menu clones entire menu context when editing a menu item. It makes everything truly live.
+**Table of Content**
 
-To start editing a menu item, **hover over a menu item** and **click on the Edit Item button**. A menu item editor will show up with the original menu context like this:
+1. Edit A Childless Menu Item
+{:toc}
 
-![start editing a menu item]({{ '/assets/images/start-editing-a-menu-item.gif' | relative_url }})
+## 1. Edit A Childless Menu Item
 
-If you don't see the settings on the left side, click on the **Settings icon** at the bottom left (bottom right for RTL languages) to access the settings.
+When clicking on a Childless Menu Item, your screen may look like this:
 
-![menu item edit screen]({{ '/assets/images/menu-item-edit-screen.png' | relative_url }})
+![editing a childless menu item]({{ '/assets/images/editing-a-childless-menu-item.png' | relative_url }})
 
-Now, go the the Submenu section, enable Mega and start building your stunning mega submenu.
+Mortar Menu supports common coponents for a menu item such as: Label, Icon, Badge, Featured Image and User Restriction.
+
+Currently, Featured Image works inside a Fullscreen menu only.
+
+**You can't nest other elements inside a Childless Menu Item*.
+
+## 2. Edit A Parent Menu Item
+
+Besides the components of a Childless Menu Item, a Parent Menu Item supports Submenu:
+
+![editing a parent menu item]({{ '/assets/images/editing-a-parent-menu-item.png' | relative_url }})
+
+You can directly add any elements into a Parent Menu Item.
+
+**Make sure to enable "Mega" when building a Mega Submenu. Else, it won't be rendered correctly**.
+
+For Normal Submenus, just nest menu items directly inside a Parent Menu Item, no need to enable "Mega".
+
+And there you will see a "Slide Templates" control. This control is to add sliding templates inside a Submenu of a Dock menu (menu having the Dock layout). For example:
+
+<video type="video/webm" src="{{ '/assets/images/sliding-templates.webm' | relative_url }}" width="360" height="auto" autoplay muted loop playsinline preload="true"></video>
+
+**When using Slide Templates, you don't need to enable "Mega"*.

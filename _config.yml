@@ -13,16 +13,16 @@
 # you will see them accessed via {{ site.title }}, {{ site.github_repo }}, and so on.
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
-title: Elemental Menu
-description: Documentaion for Elemental Menu plugin.
-baseurl: "/docs/elemental-menu" # the subpath of your site, e.g. /blog
-name: elemental-menu
-version: 2.1.5
+title: Mortar Menu
+description: Documentaion for Mortar Menu plugin.
+baseurl: "/docs/mortar-menu" # the subpath of your site, e.g. /blog
+name: mortar-menu
+version: 1.0.0
 permalink: pretty
 exclude: ["node_modules/", "*.gemspec", "*.gem", "Gemfile", "Gemfile.lock", "package.json", "package-lock.json",  "script/", "LICENSE.txt", "lib/", "bin/", "README.md", "Rakefile"]
 
 # Build settings
-destination: ./elemental-menu
+destination: ./mortar-menu
 
 # Set a path/url to a logo that will be displayed instead of the title
 logo: "/assets/images/logo.png"
