@@ -10,7 +10,7 @@ last_modified_date: 2024-07-27T18:54:08+0000
 
 Mortar Menu does not support auto-layout (the traditional way, Desktop Menu will be automatically transformed into a Mobile Menu at a selected breakpoint).
 
-In stead, you have to do it manually using the display control on the Style tab:
+In stead, it's up to you to decide where and when to show a menu using the display control on the Style tab:
 
 ![Bricks Display Control]({{ '/assets/images/display-control.png' | relative_url }})
 
