@@ -54,11 +54,15 @@ A Normal Submenu is a submenu which contains the standard menu items only:
 
 ![Submenu Hierarchy]({{ '/assets/images/submenu-hierarchy.png' | relative_url }})
 
+**Please note that these terms are relative to the closet Mortar Menu container, not the outmost Mortar Menu container*.
+
 ### 3.6. Top-Level Items & Sub-Level Items
 
 Below image illustrates the terms:
 
 ![Menu Item Hierarchy]({{ '/assets/images/item-hierarchy.png' | relative_url }})
+
+**Please note that these terms are relative to the closet Mortar Menu container, not the outmost Mortar Menu container*.
 
 ### 3.7. Icon, Badge, Item Label & Submenu Indicator
 
