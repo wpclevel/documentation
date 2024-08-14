@@ -21,7 +21,7 @@ Mortar Menu separates layouts into dedicated elements to make things lighter and
 
 This menu layout is for Desktop only.
 
-It's straightforward to work with. Just add the menu, add menu items and adjust things with its controls.
+It's straightforward to work with. Just add menu items, submenus and you're good to go.
 
 ## 2. Vertical Menu
 
@@ -29,13 +29,15 @@ It's straightforward to work with. Just add the menu, add menu items and adjust 
 
 This menu layout is for Desktop only.
 
-It's straightforward to work with. Just add the menu, add menu items and adjust things with its controls.
+It's straightforward to work with. Just add menu items, submenus and you're good to go.
 
 ## 3. Off-Canvas Menu
 
 ![off-canvas menu]({{'/assets/images/mm-offcanvas-menu.png' | relative_url}})
 
 This menu layout is for both Desktop and Mobile.
+
+You can add any element into the menu (not inside Menu Items Wrapper, it is for menu items only).
 
 There're some notes about this layout:
 
@@ -44,15 +46,30 @@ There're some notes about this layout:
 
 ![multi-level vertical submenus]({{'/assets/images/multi-level-vertical-mega-submenus.webp' | relative_url}})
 
+## 3. Paged Off-Canvas Menu
 
-## Tips & Notes
+![multi-level vertical submenus]({{'/assets/images/mm-paged-menu.webp' | relative_url}})
 
-* You can add any elements into the Mortar Menu element as direct children, not just menu items.
+This menu layout is for both Desktop and Mobile.
 
-* While editing menu layouts having Off-Canvas or Dropdown panel, you can enable "Keep Menu Open While Editing" to streamline changes:
+You can add any element into the menu (not inside Menu Items Wrapper, it is for menu items only).
 
-![keep off-canvas open]({{'/assets/images/keep-menu-open.png' | relative_url}})
+There're some notes about this layout:
 
-* For Fullscreen Menu, you must wrap menu items inside another Mortar Menu element. Else, things won't work properly.
+1. On the General control group, switch on "Keep Canvas Open While Editing" to keep the Off-Canvas open while editing.
+2. On the builder, to keep menu content editable, menu layout is just partially rendered. Please check on the frontend for a complete menu.
 
-![keep menu items wrapped]({{'/assets/images/keep-menu-items-wrapped.png' | relative_url}})
+# 4. Fullscreen Menu
+
+![multi-level vertical submenus]({{'/assets/images/mm-fullscreen-menu.webp' | relative_url}})
+
+This menu layout is for both Desktop and Mobile.
+
+You can add any element into the menu (not inside Menu Items Wrapper, it is for menu items only).
+
+There're some notes about this layout:
+
+1. On the General control group, switch on "Keep Canvas Open While Editing" to keep the Off-Canvas open while editing.
+2. You can move the Menu Items Wrapper around like this:
+
+![keep off-canvas open]({{'/assets/images/movable-items-wrapper.png' | relative_url}})

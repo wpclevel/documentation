@@ -12,4 +12,6 @@ Mortar Menu doesn't support the traditional responsive breakpoint where Desktop 
 
 ![Bricks Display Control]({{ '/assets/images/display-control.png' | relative_url }})
 
-The main reason is: more freedom and less headache with the menu content. In case Desktop Menu and Mobile Menu have the same content, you can easily duplicate the content on the builder.
+The main reason is: more freedom and less headache with the menu content.
+
+Of course, there are layouts which support both Desktop and Mobile. If menu content is the same on Desktop and Mobile, you can just adjust the responsiveness of the menu content.
