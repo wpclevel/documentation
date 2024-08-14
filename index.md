@@ -88,23 +88,25 @@ You can close a Dropdown Panel by clicking on the menu toggle button only.
 
 ### 3.11. Menu Header
 
-Menu Header is the top section of a Mobile Menu displaying in "Paged" layout.
+Menu Header is the top section of a Paged Off-Canvas Menu.
 
 ![paged menu header]({{ '/assets/images/menu-header.png' | relative_url }})
 
 ### 3.12. Initial Bubble
 
-It's the circle behind the Toggle Button when you select "Fullscreen" layout with "Bubble" entrance animation of the Off-Canvas.
+It's the circle behind the Toggle Button of a "Fullscreen Menu" with "Bubble" entrance animation of the Off-Canvas.
 
 ![the initial bubble]({{ '/assets/images/initial-bubble.png' | relative_url }})
 
-## 4. First steps
+## 4. The Idea
 
-1. On the builder, search for "mortar" keyword, you will see three elements like this:
-![searching for mortar menu element]({{ '/assets/images/search-for-mortar-menu.png' | relative_url }})
-2. Add the "Mortar Menu" element into the location you want.
-3. Add some menu items to the Mortar Menu element.
-![selecting a menu to edit]({{ '/assets/images/add-some-items.png' | relative_url }})
-4. Save the document.
+There are three cornerstone elements:
+1. Parent Menu Item - to build menu items which have submenus.
+2. Childless Menu Item - to build menu items which don't have submenus.
+3. Submenu - To contain submenu content of a Parent Menu Item.
 
-That's all to get started. Let's move to the next topic: [Adjust Menu Appearance]({{ '/adjust-menu-appearance' | relative_url }})
+And based on those three elements, Mortar Menu defines eight layouts which cover almost every menu you have seen:
+
+![Mortar Menu Element]({{'/assets/images/mortar-menu-premade-layouts.png' | relative_url}})
+
+That's all you need to keep in mind to get started. Let's move to the next topic: [Adjust Menu Appearance]({{ '/adjust-menu-appearance' | relative_url }})

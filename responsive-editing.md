@@ -2,16 +2,14 @@
 layout: default
 title: Responsive Editing
 nav_order: 4
-last_modified_date: 2024-07-27T18:54:08+0000
+last_modified_date: 2024-08-14T18:54:08+0000
 ---
 
 # Responsive Editing
 {: .no_toc}
 
-Mortar Menu does not support auto-layout (the traditional way, Desktop Menu will be automatically transformed into a Mobile Menu at a selected breakpoint).
-
-In stead, it's up to you to decide where and when to show a menu using the display control on the Style tab:
+Mortar Menu doesn't support the traditional responsive breakpoint where Desktop Menu will be automatically transformed into a Mobile Menu. Instead, you build a different menu for Mobile and decide when to show it with the Bricks' Display control:
 
 ![Bricks Display Control]({{ '/assets/images/display-control.png' | relative_url }})
 
-This way, we have more freedom and flexibility with less headache.
+The main reason is: more freedom and less headache with the menu content. In case Desktop Menu and Mobile Menu have the same content, you can easily duplicate the content on the builder.
