@@ -98,15 +98,20 @@ It's the circle behind the Toggle Button of a "Fullscreen Menu" with "Bubble" en
 
 ![the initial bubble]({{ '/assets/images/initial-bubble.png' | relative_url }})
 
-## 4. The Idea
+## 4. Fundamental Elements
 
-There are three cornerstone elements:
-1. Parent Menu Item - to build menu items which have submenus.
-2. Childless Menu Item - to build menu items which don't have submenus.
+There are four cornerstone elements:
+1. Parent Menu Item - To build menu items which have submenus.
+2. Childless Menu Item - To build menu items which don't have submenus.
 3. Submenu - To contain submenu content of a Parent Menu Item.
+4. Menu Items Wrapper - To contain menu items, separate them from other elements you may add to a menu.
 
-And based on those three elements, Mortar Menu defines eight layouts which cover almost every menu you have seen:
+And based on those four elements, Mortar Menu also defines eight ready-to-use layouts which cover almost every menu you have seen:
 
 ![Mortar Menu Element]({{'/assets/images/mortar-menu-premade-layouts.png' | relative_url}})
+
+## 5. First Steps
+
+
 
 That's all you need to keep in mind to get started. Let's move to the next topic: [Adjust Menu Appearance]({{ '/adjust-menu-appearance' | relative_url }})

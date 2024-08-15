@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Menu Layouts
-nav_order: 2
+nav_order: 4
 last_modified_date: 2024-08-14T16:19:08+0000
 ---
 
@@ -66,7 +66,7 @@ There're some notes about this layout:
 1. On the General control group, switch on "Keep Canvas Open While Editing" to keep the Off-Canvas open while editing.
 2. You can move the Menu Items Wrapper around like this:
 
-![keep off-canvas open]({{'/assets/images/movable-items-wrapper.png' | relative_url}})
+![movable items wrapper]({{'/assets/images/movable-items-wrapper.png' | relative_url}})
 
 # 6. Tabbed Menu
 
@@ -93,3 +93,11 @@ There're some notes about this layout:
 2. Currently, inside a Dock Menu, Mega content of a submenu only accepts Section templates:
 
 ![dock menu - mega templates]({{'/assets/images/dock-mega-templates.png' | relative_url}})
+
+# 8. Dropdown Menu
+
+![dropdown menu]({{'/assets/images/dropdown-menu.png' | relative_url}})
+
+This menu layout is for both Desktop and Mobile.
+
+It's straightforward to work with. Just add menu items, submenus and you're good to go.
