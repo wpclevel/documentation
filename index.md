@@ -106,7 +106,7 @@ There are four cornerstone elements:
 3. Submenu - To contain submenu content of a Parent Menu Item.
 4. Menu Items Wrapper - To contain menu items, separate them from other elements you may add to a menu.
 
-And based on those four elements, Mortar Menu also defines eight ready-to-use layouts which cover almost every menu you have seen:
+And based on those four elements, Mortar Menu defines eight ready-to-use layouts which cover almost every menu you have seen:
 
 ![Mortar Menu Element]({{'/assets/images/mortar-menu-premade-layouts.png' | relative_url}})
 
