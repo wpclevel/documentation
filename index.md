@@ -108,10 +108,14 @@ There are four cornerstone elements:
 
 And based on those four elements, Mortar Menu defines eight ready-to-use layouts which cover almost every menu you have seen:
 
-![Mortar Menu Element]({{'/assets/images/mortar-menu-premade-layouts.png' | relative_url}})
+![Mortar Menu Elements]({{'/assets/images/mortar-menu-premade-layouts.png' | relative_url}})
 
 ## 5. First Steps
 
+1. On the elements searchbox, search for "mortar" keyword.
+2. Choose a menu layout and add it to the builder.
+3. Add some menu items.
+![menu structure]({{'/assets/images/add-some-items.png' | relative_url}})
+6. Save the builder.
 
-
-That's all you need to keep in mind to get started. Let's move to the next topic: [Adjust Menu Appearance]({{ '/adjust-menu-appearance' | relative_url }})
+That's all to get started. Let's move to the next topic: [Edit A Menu Item]({{ '/edit-a-menu-item' | relative_url }})

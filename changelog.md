@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Changelog
-nav_order: 99
+nav_order: 9
 last_modified_date: 2024-07-27T18:54:08+0000
 ---
 
