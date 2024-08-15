@@ -4,7 +4,7 @@ title: Getting Started
 nav_order: 1
 description: "This document tells you the requirements of Mortar Menu and its basic concepts to help you get started quickly."
 permalink: /
-last_modified_date: 2024-09-09T17:54:08+0000
+last_modified_date: 2024-08-15T17:54:08+0000
 ---
 
 # Getting Started

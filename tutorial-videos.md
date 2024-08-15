@@ -2,7 +2,7 @@
 layout: default
 title: Video Tutorials
 nav_order: 8
-last_modified_date: 2024-07-27T23:17:08+0000
+last_modified_date: 2024-08-15T23:17:08+0000
 ---
 
 <!-- To understand these tutorials, we assume that you have the fundamentals of the Bricks Builder. We won't go in details with Bricks' stuff.
