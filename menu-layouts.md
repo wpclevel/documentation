@@ -37,8 +37,6 @@ It's straightforward to work with. Just add menu items, submenus and you're good
 
 This menu layout is for both Desktop and Mobile.
 
-You can add any element into the menu (not inside Menu Items Wrapper, it is for menu items only).
-
 There're some notes about this layout:
 
 1. On the General control group, switch on "Keep Canvas Open While Editing" to keep the Off-Canvas open while editing.
@@ -46,26 +44,22 @@ There're some notes about this layout:
 
 ![multi-level vertical submenus]({{'/assets/images/multi-level-vertical-mega-submenus.webp' | relative_url}})
 
-## 3. Paged Off-Canvas Menu
+## 4. Paged Off-Canvas Menu
 
 ![multi-level vertical submenus]({{'/assets/images/mm-paged-menu.webp' | relative_url}})
 
 This menu layout is for both Desktop and Mobile.
-
-You can add any element into the menu (not inside Menu Items Wrapper, it is for menu items only).
 
 There're some notes about this layout:
 
 1. On the General control group, switch on "Keep Canvas Open While Editing" to keep the Off-Canvas open while editing.
 2. On the builder, to keep menu content editable, menu layout is just partially rendered. Please check on the frontend for a complete menu.
 
-# 4. Fullscreen Menu
+# 5. Fullscreen Menu
 
-![multi-level vertical submenus]({{'/assets/images/mm-fullscreen-menu.webp' | relative_url}})
+![fullscreen menu]({{'/assets/images/mm-fullscreen-menu.webp' | relative_url}})
 
 This menu layout is for both Desktop and Mobile.
-
-You can add any element into the menu (not inside Menu Items Wrapper, it is for menu items only).
 
 There're some notes about this layout:
 
@@ -73,3 +67,29 @@ There're some notes about this layout:
 2. You can move the Menu Items Wrapper around like this:
 
 ![keep off-canvas open]({{'/assets/images/movable-items-wrapper.png' | relative_url}})
+
+# 6. Tabbed Menu
+
+![tabbed menu]({{'/assets/images/mm-tabbed-menu.webp' | relative_url}})
+
+This menu layout is for nested tabs inside a Mega Submenu only.
+
+There're some notes about this layout:
+
+1. On the builder, to keep content editable, the menu is just partially rendered. Please check on the frontend for a complete menu.
+2. You don't need to divide columns. Just add the menu directly into a Container, add menu items and submenus. Normal Submenus will inherit the width of the Menu Items Wrapper. The last submenu will take remaining width.
+
+![put tabbed menu inside a container]({{'/assets/images/mm-tabbed-inside-container.png' | relative_url}})
+
+# 7. Dock Menu
+
+![dock menu]({{'/assets/images/mm-dock-menu.webp' | relative_url}})
+
+This menu layout is for both Desktop and Mobile.
+
+There're some notes about this layout:
+
+1. Because of DOM modified, click on a Submenu on the Structure panel won't show it. Please click on its Parent Menu Item instead.
+2. Currently, inside a Dock Menu, Mega content of a submenu only accepts Section templates:
+
+![dock menu - mega templates]({{'/assets/images/dock-mega-templates.png' | relative_url}})
