@@ -44,6 +44,6 @@ You can nest any elements inside the Submenu:
 
 **Make sure to enable Mega when building a Mega Submenu. Else, it won't be rendered correctly**.
 
-For Normal Submenus, just nest menu items directly inside the Submenu container, no need to enable "Mega".
+**For Normal Submenus, just nest menu items directly inside the Submenu container, no need to enable Mega**.
 
 When enable Mega, you will see a "Slide Templates" control. This control is to add sliding templates to a Submenu of a Dock menu (using the Dock Menu layout).
