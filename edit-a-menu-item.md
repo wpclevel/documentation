@@ -16,7 +16,7 @@ last_modified_date: 2024-08-19T10:08:08+0000
 ## 1. Tips
 
 1. Controls of a menu item have higher priority than controls of Menu Layout.
-2. Changing the element label on the structure panel will change the menu item label automatically:
+2. Changing the element label will change the menu item label automatically:
 
 <video type="video/mov" src="https://static.wpclevel.com/vid/mortar-menu-synchronized-label.mov" width="100%" height="auto" autoplay muted loop playsinline preload="true"></video>
 
@@ -46,4 +46,4 @@ You can nest any elements inside the Submenu:
 
 **For Normal Submenus, just nest menu items directly inside the Submenu container, no need to enable Mega**.
 
-When enable Mega, you will see a "Slide Templates" control. This control is to add sliding templates to a Submenu of a Dock menu (using the Dock Menu layout).
+When enable Mega, you will see a "Slide Templates" control. This control is to add sliding templates to a Submenu of a Dock menu (using the Dock Menu layout - you will learn about this layout on the [Menu Layouts](/docs/mortar-menu/menu-layouts) page).

@@ -14,4 +14,4 @@ Mortar Menu doesn't support the traditional responsive breakpoint where Desktop 
 
 The main reason is: more freedom and less headache with the menu content.
 
-Of course, there are layouts which support both Desktop and Mobile. If menu content is the same on Desktop and Mobile, you can just adjust the responsiveness of the menu content.
+Of course, there are layouts which can be used on both Desktop and Mobile. And if menu content is the same on Desktop and Mobile, you can just duplicate and adjust the responsiveness of the content.

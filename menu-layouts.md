@@ -60,7 +60,7 @@ There're some notes about this layout:
 
 ![tabbed menu]({{'/assets/images/mm-tabbed-menu.webp' | relative_url}})
 
-This menu layout is for nested tabs inside a Mega Submenu only. It's not a stand-alone menu.
+This menu layout is for nested tabs inside a Mega Submenu only. It's not a stand-alone menu and is for Desktop only.
 
 There're some notes about this layout:
 
@@ -85,7 +85,5 @@ There're some notes about this layout:
 # 8. Dropdown Menu
 
 ![dropdown menu]({{'/assets/images/dropdown-menu.png' | relative_url}})
-
-This menu layout is for both Desktop and Mobile.
 
 It's straightforward to work with. Just add menu items, submenus and you're good to go.
