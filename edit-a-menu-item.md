@@ -28,9 +28,7 @@ When clicking on a Childless Menu Item, your screen may look like this:
 
 Mortar Menu supports common coponents for a menu item such as: Label, Icon, Badge and Featured Image.
 
-Currently, Featured Image works inside a Fullscreen Menu, Horizontal Menu and Vertical Menu only.
-
-**Don't nest any element inside a Childless Menu Item!*
+Currently, Featured Image works inside a Fullscreen Menu only.
 
 ## 3. Edit A Parent Menu Item
 

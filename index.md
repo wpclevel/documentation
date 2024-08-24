@@ -17,7 +17,7 @@ last_modified_date: 2024-08-15T17:54:08+0000
 
 ## 1. Requirements
 
-All you need is an active installation of the Bricks Builder version 1.9.5 or greater.
+All you need is an active installation of the Bricks Builder version 1.9.9 or greater.
 
 ## 2. Installation
 
@@ -29,7 +29,7 @@ If you're new to WordPress, please refer to [WordPress codex's instruction](http
 
 ### 3.1. Mega Menu
 
-A Mega Menu is a whole menu which has menu item(s) and at least one [Mega Item](#32-mega-item).
+A Mega Menu is a whole menu which has at least one [Mega Item](#32-mega-item).
 
 ### 3.2. Mega Item
 
@@ -43,7 +43,7 @@ A Mega Submenu is a submenu which can contain any kind of content, not just menu
 
 ### 3.4. Normal Submenu
 
-A Normal Submenu is a submenu which contains the standard menu items only:
+A Normal Submenu is a submenu which contains just menu items only:
 
 ![A Normal Submenu]({{ '/assets/images/normal-submenu.png' | relative_url }})
 
@@ -54,7 +54,7 @@ A Normal Submenu is a submenu which contains the standard menu items only:
 
 ![Submenu Hierarchy]({{ '/assets/images/submenu-hierarchy.png' | relative_url }})
 
-**Please note that these terms are relative to the closet Mortar Menu container, not the outmost Mortar Menu container*.
+**Please note that these terms are relative to the closet menu container, not the outmost menu container*.
 
 ### 3.6. Top-Level Items & Sub-Level Items
 
@@ -62,7 +62,7 @@ Below image illustrates the terms:
 
 ![Menu Item Hierarchy]({{ '/assets/images/item-hierarchy.png' | relative_url }})
 
-**Please note that these terms are relative to the closet Mortar Menu container, not the outmost Mortar Menu container*.
+**Please note that these terms are relative to the closet menu container, not the outmost menu container*.
 
 ### 3.7. Icon, Badge, Item Label & Submenu Indicator
 
@@ -70,9 +70,9 @@ Below image illustrates the terms:
 
 ![Icon, Badge & Item Label]({{ '/assets/images/basic-terms.png' | relative_url }})
 
-### 3.8. Canvas & Overlay
+### 3.8. Off-Canvas (Canvas) & Overlay
 
-1. Canvas Panel is a panel which is hidden by default. By clicking on the menu toggle button, this panel will appear, covers entire screen with an overlay and temporarily block the page behind it from interaction:
+1. Canvas Panel is a panel which is hidden by default. By clicking on the menu toggle button, this panel will appear, covers entire screen with or without an overlay and temporarily block the page behind it from interaction:
 
 2. Overlay is the mask layer which covers part of the page when a Menu is active. For example, the dark transparent layer below:
 
@@ -101,12 +101,12 @@ It's the circle behind the Toggle Button of a "Fullscreen Menu" with "Bubble" en
 ## 4. Fundamental Elements
 
 There are four cornerstone elements:
-1. Parent Menu Item - To build menu items which have submenus.
-2. Childless Menu Item - To build menu items which don't have submenus.
-3. Submenu - To contain submenu content of a Parent Menu Item.
-4. Menu Items Wrapper - To contain menu items, separate them from other elements you may add to a menu.
+1. Items Wrapper - To contain menu items only.
+2. Parent Menu Item - To build menu items which have submenus.
+3. Childless Menu Item - To build menu items which don't have submenus.
+4. Submenu - To contain submenu content of a Parent Menu Item.
 
-And based on those four elements, Mortar Menu defines eight ready-to-use layouts which cover almost every menu you have seen:
+And based on those four elements, Mortar Menu defines eight ready-to-use layouts which cover almost every menu you may have seen:
 
 ![Mortar Menu Elements]({{'/assets/images/mortar-menu-premade-layouts.png' | relative_url}})
 

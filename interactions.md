@@ -30,6 +30,6 @@ For menu layouts having the Off-Canvas and the Menu Toggle button, there are als
 
 ![canvas interaction ids]({{ '/assets/images/canvas-interaction-ids.png' | relative_url }})
 
-Same as for Submenu, these interaction IDs are for the Animation End trigger to animate elements inside the Off-Canvas after the Off-Canvas finishes its entrance animation or its exit animation.
+Same as Submenu, these interaction IDs are for the Animation End trigger to animate elements inside the Off-Canvas after the Off-Canvas finishes its entrance animation or its exit animation.
 
 There's also a Animation Delay control to delay the Exit Animation of the Off-Canvas until the elements inside the Off-Canvas finsish their exit animation.

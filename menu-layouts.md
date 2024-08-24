@@ -13,6 +13,8 @@ last_modified_date: 2024-08-15T16:19:08+0000
 1. Horizontal Menu
 {:toc}
 
+**Please note that, to keep content editable and avoid builder lag, some menu layouts are partially rendered on the builder. For a complete menu, please check on the frontend*.
+
 ## 1. Horizontal Menu
 
 ![horizontal menu]({{'/assets/images/mm-horizontal-menu.png' | relative_url}})
@@ -64,10 +66,9 @@ This menu layout is for nested tabs inside a Mega Submenu only. It's not a stand
 
 There're some notes about this layout:
 
-1. On the builder, to keep content editable, the menu is just partially rendered. Please check on the frontend for a complete menu.
-2. You don't need to divide columns. Just add the menu directly into a Container, add menu items and submenus. Normal Submenus will inherit the width of the Menu Items Wrapper. The last submenu will take remaining width.
+1. You don't need to divide columns. Just add the Tabbed Menu directly into a Container. Normal Submenus will inherit the width of the Items Wrapper and the last submenu will take remaining width automatically.
 
-![put tabbed menu inside a container]({{'/assets/images/mm-tabbed-inside-container.png' | relative_url}})
+![tabbed menu inside a container]({{'/assets/images/mm-tabbed-inside-container.png' | relative_url}})
 
 # 7. Dock Menu
 
@@ -77,8 +78,7 @@ This menu layout is for both Desktop and Mobile.
 
 There're some notes about this layout:
 
-1. Because of DOM modified, click on a Submenu on the Structure panel won't show it. Please click on its Parent Menu Item instead.
-2. Currently, inside a Dock Menu, Mega content of a submenu only accepts Section templates:
+1. Currently, inside a Dock Menu, mega content of a submenu accepts Section templates only:
 
 ![dock menu - mega templates]({{'/assets/images/dock-mega-templates.png' | relative_url}})
 
