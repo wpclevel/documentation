@@ -19,9 +19,9 @@ There's one issue you might have when using Mortar Menu with a caching plugin. I
 
 ## 1. Toggle Button not working (Double clicks issue)
 
-You may read a detailed article explaining the root cause and solutions [here](https://wpclevel.com/blog/2021/11/how-to-fix-menu-toggle-double-clicks-issue.html).
+You may read a detailed article explaining the root cause and solutions [here](https://wpclevel.com/blog/2021/11/how-to-fix-menu-toggle-double-clicks-issue.html). We use Elementor for demonstration there but it's the same for Bricks.
 
-Basically, this often happens when you enabled "Delay JavaScript execution". And while being delayed, there's no script to handle the very first user interaction.
+Basically, this happens when you enabled "Delay JavaScript execution". And while being delayed, there's no script to handle the very first user interaction.
 
 ![WP-Rocket - delay javascript execution](https://static.wpclevel.com/img/wp-rocket-delaying-js-execution.png)
 

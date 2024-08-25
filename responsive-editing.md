@@ -12,6 +12,6 @@ Mortar Menu **doesn't support the traditional responsive breakpoint** where Desk
 
 ![Bricks Display Control]({{ '/assets/images/display-control.png' | relative_url }})
 
-The main reason is: more freedom and less headache with the menu content.
+The main reason is to have more freedom and less headache with the menu content.
 
-Of course, there are layouts which can be used on both Desktop and Mobile like Off-Canvas, Fullscreen or Dropdown. You just need to adjust responsiveness of menu content inside those layouts.
+And there are layouts which can be used on both Desktop and Mobile like Off-Canvas, Fullscreen or Dropdown. You just need to adjust responsiveness of menu content inside those layouts.

@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Edit A Menu Item
-nav_order: 2
+nav_order: 3
 last_modified_date: 2024-08-19T10:08:08+0000
 ---
 
@@ -16,7 +16,7 @@ last_modified_date: 2024-08-19T10:08:08+0000
 ## 1. Tips
 
 1. Controls of a menu item have higher priority than controls of Menu Layout.
-2. Changing the element label will change the menu item label automatically:
+2. Changing the element label will automatically change the menu item label as well:
 
 <video type="video/mov" src="https://static.wpclevel.com/vid/mortar-menu-synchronized-label.mov" width="100%" height="auto" autoplay muted loop playsinline preload="true"></video>
 
@@ -40,8 +40,8 @@ You can nest any elements inside the Submenu:
 
 ![editing a submenu]({{ '/assets/images/editing-submenu.png' | relative_url }})
 
-**Make sure to enable Mega when building a Mega Submenu. Else, it won't be rendered correctly**.
+Some notes when editing a Submenu:
 
-**For Normal Submenus, just nest menu items directly inside the Submenu container, no need to enable Mega**.
-
-When enable Mega, you will see a "Slide Templates" control. This control is to add sliding templates to a Submenu of a Dock menu (using the Dock Menu layout - you will learn about this layout on the [Menu Layouts](/docs/mortar-menu/menu-layouts) page).
+1. Make sure to enable Mega and wrap mega content inside a Container when building a Mega Submenu. Else, it won't be rendered correctly.
+2. For Normal Submenus, just nest menu items inside the Submenu container. Don't enable Mega.
+3. When enable Mega, you will see a "Slide Templates" control. This control is to add slides into a Submenu of a Dock menu (using the Dock Menu layout - you can learn about this layout on the [Menu Layouts](/docs/mortar-menu/menu-layouts/#7-dock-menu) page).

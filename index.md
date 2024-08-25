@@ -106,7 +106,7 @@ There are four cornerstone elements:
 3. Childless Menu Item - To build menu items which don't have submenus.
 4. Submenu - To contain submenu content of a Parent Menu Item.
 
-And based on those four elements, Mortar Menu defines eight ready-to-use layouts which cover almost every menu you may have seen:
+And bases on those four elements, Mortar Menu also defines eight ready-to-use layouts:
 
 ![Mortar Menu Elements]({{'/assets/images/mortar-menu-premade-layouts.png' | relative_url}})
 
