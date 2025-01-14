@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Responsive Editing
-nav_order: 4
+nav_order: 5
 last_modified_date: 2024-08-14T18:54:08+0000
 ---
 

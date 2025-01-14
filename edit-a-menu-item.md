@@ -1,8 +1,8 @@
 ---
 layout: default
 title: Edit A Menu Item
-nav_order: 3
-last_modified_date: 2024-08-19T10:08:08+0000
+nav_order: 4
+last_modified_date: 2025-01-14T22:08:08+0000
 ---
 
 # Edit A Menu Item
@@ -15,7 +15,7 @@ last_modified_date: 2024-08-19T10:08:08+0000
 
 ## 1. Tips
 
-1. Controls of a menu item have higher priority than controls of Menu Layout.
+1. Controls of a menu item have higher priority than controls of a Menu Layout.
 2. Changing the element label will automatically change the menu item label as well:
 
 <video type="video/mov" src="https://static.wpclevel.com/vid/mortar-menu-synchronized-label.mov" width="100%" height="auto" autoplay muted loop playsinline preload="true"></video>
@@ -36,9 +36,13 @@ Besides the components of a Childless Menu Item, a Parent Menu Item supports Sub
 
 ![editing a parent menu item]({{ '/assets/images/editing-parent-item.png' | relative_url }})
 
-You can nest any elements inside the Submenu:
+You can nest any elements inside the Submenu (make sure to enable Mega first):
 
 ![editing a submenu]({{ '/assets/images/editing-submenu.png' | relative_url }})
+
+Or even use the Query Loop to query custom menu items:
+
+![submenu query loop]({{ '/assets/images/submenu-query-loop.png' | relative_url }})
 
 Some notes when editing a Submenu:
 

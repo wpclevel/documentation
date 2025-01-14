@@ -4,7 +4,7 @@ title: Getting Started
 nav_order: 1
 description: "This document tells you the requirements of Mortar Menu and its basic concepts to help you get started quickly."
 permalink: /
-last_modified_date: 2024-08-15T17:54:08+0000
+last_modified_date: 2025-01-14T21:54:08+0000
 ---
 
 # Getting Started
@@ -98,19 +98,7 @@ It's the circle behind the Toggle Button of a "Fullscreen Menu" with "Bubble" en
 
 ![the initial bubble]({{ '/assets/images/initial-bubble.png' | relative_url }})
 
-## 4. Fundamental Elements
-
-There are four cornerstone elements:
-1. Items Wrapper - To contain menu items only.
-2. Parent Menu Item - To build menu items which have submenus.
-3. Childless Menu Item - To build menu items which don't have submenus.
-4. Submenu - To contain submenu content of a Parent Menu Item.
-
-And bases on those four elements, Mortar Menu also defines eight ready-to-use layouts:
-
-![Mortar Menu Elements]({{'/assets/images/mortar-menu-premade-layouts.png' | relative_url}})
-
-## 5. First Steps
+## 4. First Steps
 
 1. On the elements searchbox, search for "mortar" keyword.
 2. Choose a menu layout and add it to the builder.
@@ -118,4 +106,4 @@ And bases on those four elements, Mortar Menu also defines eight ready-to-use la
 ![menu structure]({{'/assets/images/add-some-items.png' | relative_url}})
 6. Save the builder.
 
-That's all to get started. Let's move to the next topic: [Edit A Menu Item]({{ '/edit-a-menu-item' | relative_url }})
+That's all to get started. Let's move to the next topic: [Menu Elements]({{ '/menu-elements' | relative_url }})

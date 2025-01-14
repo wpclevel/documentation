@@ -17,7 +17,7 @@ title: Mortar Menu
 description: Documentaion for Mortar Menu plugin.
 baseurl: "/docs/mortar-menu" # the subpath of your site, e.g. /blog
 name: mortar-menu
-version: 1.0.0
+version: 1.0
 permalink: pretty
 exclude: ["node_modules/", "*.gemspec", "*.gem", "Gemfile", "Gemfile.lock", "package.json", "package-lock.json",  "script/", "LICENSE.txt", "lib/", "bin/", "README.md", "Rakefile"]
 

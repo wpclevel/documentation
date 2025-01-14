@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Multilingual Menus
-nav_order: 6
+nav_order: 7
 last_modified_date: 2024-08-15T10:45:08+0000
 ---
 
