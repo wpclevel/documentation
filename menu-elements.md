@@ -30,7 +30,7 @@ This element doesn't add any specific control to the Style tab.
 
 ## 2. Submenu
 
-![Mortar Menu - Parent Menu Item]({{'/assets/images/mortar-menu--submenu.png' | relative_url}})
+![Mortar Menu - Parent Menu Item]({{'/assets/images/submenu-element.png' | relative_url}})
 
 This element is a container for mega content or sub-level menu items. For more info, please refer to [Edit A Menu Item]({{ '/edit-a-menu-item/#3-edit-a-parent-menu-item' | relative_url }}).
 

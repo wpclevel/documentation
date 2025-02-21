@@ -16,7 +16,7 @@ last_modified_date: 2025-01-14T22:08:08+0000
 ## 1. Tips
 
 1. Controls of a menu item have higher priority than controls of a Menu Layout.
-2. Changing the element label will automatically change the menu item label as well:
+2. Changing the element name & hit ENTER will automatically change the menu item label as well:
 
 <video type="video/mov" src="https://static.wpclevel.com/vid/mortar-menu-synchronized-label.mov" width="100%" height="auto" autoplay muted loop playsinline preload="true"></video>
 
@@ -46,6 +46,6 @@ Or even use the Query Loop to query custom menu items:
 
 Some notes when editing a Submenu:
 
-1. Make sure to enable Mega and wrap mega content inside a Container when building a Mega Submenu. Else, it won't be rendered correctly.
-2. For Normal Submenus, just nest menu items inside the Submenu container. Don't enable Mega.
+1. Make sure to enable Mega and wrap content inside a Container element when building a Mega Submenu. Else, it won't be rendered correctly.
+2. To create Normal Submenus, just nest menu items inside the Submenu element. Don't enable Mega.
 3. When enable Mega, you will see a "Slide Templates" control. This control is to add slides into a Submenu of a Dock menu (using the Dock Menu layout - you can learn about this layout on the [Menu Layouts](/docs/mortar-menu/menu-layouts/#7-dock-menu) page).

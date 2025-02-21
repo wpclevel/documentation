@@ -25,7 +25,7 @@ The basic steps for all layouts are:
 
 ![horizontal menu]({{'/assets/images/mm-horizontal-menu.png' | relative_url}})
 
-It's straightforward to work with. Just add the menu layout, add menu items and you're good to go.
+It's straightforward to work with. Just add the menu layout, add menu items into the Items Wrapper and you're good to go.
 
 ## 2. Vertical Menu
 
@@ -33,7 +33,7 @@ It's straightforward to work with. Just add the menu layout, add menu items and 
 
 A note about this layout:
 
-1. To set the width of a submenu, please select "Custom" on the "Width As" control of a submenu.
+1. To set a custom width for a submenu, please select "Custom" on the "Width As" control of a submenu.
 
 ## 3. Off-Canvas Menu
 
@@ -94,4 +94,4 @@ A note about this layout:
 
 ![dropdown menu]({{'/assets/images/dropdown-menu.png' | relative_url}})
 
-It's straightforward to work with. Just add the menu layout, add menu items and you're good to go.
+It's straightforward to work with. Just add the menu layout, add menu items into the Items Wrapper and you're good to go.

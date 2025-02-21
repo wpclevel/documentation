@@ -27,25 +27,25 @@ If you're new to WordPress, please refer to [WordPress codex's instruction](http
 
 ## 3. Terminologies
 
-### 3.1. Mega Menu
+### 3.1. Normal Submenu
 
-A Mega Menu is a whole menu which has at least one [Mega Item](#32-mega-item).
+A Normal Submenu is a submenu which contains just the standard menu items only:
 
-### 3.2. Mega Item
+![A Normal Submenu]({{ '/assets/images/normal-submenu.png' | relative_url }})
 
-A Mega Item is a parent menu item which has a [Mega Submenu](#33-mega-submenu)
+### 3.2. Mega Submenu
 
-### 3.3. Mega Submenu
-
-A Mega Submenu is a submenu which can contain any kind of content, not just menu items:
+A Mega Submenu is a submenu which contains extensive content rather than just the standard menu items:
 
 ![A Mega Submenu]({{ '/assets/images/mega-submenu.png' | relative_url }})
 
-### 3.4. Normal Submenu
+### 3.3. Mega Item
 
-A Normal Submenu is a submenu which contains just menu items only:
+A Mega Item is a parent menu item which has a [Mega Submenu](#32-mega-submenu)
 
-![A Normal Submenu]({{ '/assets/images/normal-submenu.png' | relative_url }})
+### 3.4. Mega Menu
+
+A Mega Menu is a whole menu which contains menu item(s) and has at least one [Mega Item](#33-mega-item).
 
 ### 3.5. Top-Level Submenu & Sub-Level Submenu
 
@@ -94,16 +94,8 @@ Menu Header is the top section of a Paged Off-Canvas Menu.
 
 ### 3.12. Initial Bubble
 
-It's the circle behind the Toggle Button of a "Fullscreen Menu" with "Bubble" entrance animation of the Off-Canvas.
+It's the circle behind the Toggle Button of a Fullscreen Menu with "Bubble" entrance animation of the Off-Canvas:
 
 ![the initial bubble]({{ '/assets/images/initial-bubble.png' | relative_url }})
-
-## 4. First Steps
-
-1. On the elements searchbox, search for "mortar" keyword.
-2. Choose a menu layout and add it to the builder.
-3. Add some menu items.
-![menu structure]({{'/assets/images/add-some-items.png' | relative_url}})
-6. Save the builder.
 
 That's all to get started. Let's move to the next topic: [Menu Elements]({{ '/menu-elements' | relative_url }})
