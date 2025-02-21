@@ -32,9 +32,7 @@ First, copy and paste the following script into your theme footer (before the cl
 ```js
 <script id="timingDelayExecution">
 // 500 milliseconds after a page loaded, trigger a fake user interaction.
-if ('ontouchstart' in window || navigator.maxTouchPoints > 0 || navigator.msMaxTouchPoints > 0) {
-	window.onload = () => setTimeout(() => window.dispatchEvent(new Event('touchend')), 500); // 500 milliseconds
-}
+window.onload = () => setTimeout(() => window.dispatchEvent(new Event('touchend')), 500);
 </script>
 ```
 
