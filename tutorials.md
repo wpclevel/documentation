@@ -14,7 +14,8 @@ Also, please try remembering all [these terminologies](/docs/mortar-menu/#3-term
 
 You can skip the other documentation and dive into our tutorial videos below to quickly get the ideas:
 
-1. [Mortar Menu - Multi-Level Vertical Off-Canvas Menu](https://youtu.be/p9PDlrE55bM)
+1. [Mortar Menu - Multi-Level Vertical Off-Canvas Menu](https://www.youtube.com/watch?v=p9PDlrE55bM)
 2. [Mortar Menu - Custom Menu Toggle Button](https://www.youtube.com/watch?v=iylVBNuuyAM)
+2. [Mortar Menu - How to use WPML language switcher](https://www.youtube.com/watch?v=zztFaAoIXl4)
 
 For latest tutorial, feel free to subscribe to [our channel](https://www.youtube.com/@wpclevel)!

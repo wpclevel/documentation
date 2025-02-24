@@ -17,10 +17,10 @@ In this article, we use [WPML](https://wpml.org/) as an example.
 
 ## 1. Translate a menu.
 
-Mortar Menu's components are just Bricks elements. So, it's just translating the template containing the menu.
+Mortar Menu's components are just Bricks elements or WordPress menus. So, it's just translating the template containing the menu or translating a WordPress menu.
 
 If you don't know how to translate a template with WPML, please refer to [this article](https://academy.bricksbuilder.io/article/how-to-use-wpml-with-bricks/).
 
 ## 3. Language switcher.
 
-Mortar Menu supports Language Switcher by default. You just need to add it inside the Mortar Menu element.
+Mortar Menu supports Language Switcher by default. You can quickly learn how to use it with Mortar Menu [here](https://youtu.be/zztFaAoIXl4).
