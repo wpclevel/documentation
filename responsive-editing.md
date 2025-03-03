@@ -20,13 +20,15 @@ After years of building navigation menus, below are what we have learned before 
 
 **1. Maybe save time**
 
-If Desktop Menu and Mobile Menu have the same content, it does save you some minutes of copying-and-pasting element. But if they doesn't have the same content, the time to show/hide elements based on breakpoint might not save your time.
+If Desktop Menu and Mobile Menu have the **same content**, it does save you some minutes of copying elements.
+
+If they **don't have the same content**, the time to show/hide elements based on breakpoints might not save your time.
 
 **2. Less DOM output**
 
 Since a menu is rendered once, the DOM output is less than having two menus.
 
-One thing people often misunderstand is that there are less HTTP requests as well. It's not true. All modern browsers support [HTTP caching](https://developer.mozilla.org/en-US/docs/Web/HTTP/Caching). So two menus having the same content will do the same amount of HTTP requests as having one menu.
+People often misunderstand is that there are less HTTP requests as well. It's not true. All modern browsers support [HTTP caching](https://developer.mozilla.org/en-US/docs/Web/HTTP/Caching). So, two menus having the same content will use the same amount of HTTP requests as having one menu.
 
 ## The Cons of the traditional responsive method
 
@@ -45,3 +47,9 @@ It's possible to make it work. But, extra code to manipulate the DOM is risky fo
 **3. Massive amount of controls will confuse users**
 
 If controls of both Mobile Menu and Desktop Menu are in one element, the amount of controls for all menu layouts will be massive for users to handle.
+
+## Conclusion
+
+From those Pros & Cons, you can see the traditional responsive method has no real benefit.
+
+And since Bricks doesn't support an all-in-one element, we decided to not support the traditional responsive method.
