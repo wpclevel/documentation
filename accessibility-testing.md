@@ -15,4 +15,4 @@ We recommend to use [Narrator](https://support.microsoft.com/en-us/windows/compl
 
 ## Keyboard users
 
-While testing for keyboard users, **please DO NOT use your mouse**! Once you move your mouse, the plugin will treat you as normal users, accessibility mode will be turned off for maximum user experience.
+While testing for keyboard users, **DO NOT use your mouse or touchpad**, just use keyboard to navigate! Once the plugin detects you move your mouse or touchpad, accessibility mode will be turned off for maximum user experience.

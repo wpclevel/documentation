@@ -8,7 +8,7 @@ last_modified_date: 2025-02-20T18:29:08+0000
 # Responsive Editing
 {: .no_toc}
 
-Mortar Menu **doesn't support the traditional responsive method**: Desktop Menu will be automatically transformed into a Mobile Menu at a certain breakpoint. Instead, you **build a different menu for Mobile** and decide when & where to show it with the Bricks' Display control:
+Mortar Menu **doesn't support the traditional responsive method**. Desktop Menu won't be automatically transformed into a Mobile Menu at a certain breakpoint. Instead, you **build a different menu for Mobile** and decide when & where to show it with the Bricks' Display control:
 
 ![Bricks Display Control]({{ '/assets/images/display-control.png' | relative_url }})
 
@@ -50,4 +50,4 @@ If controls of both Mobile Menu and Desktop Menu are in one element, the amount 
 
 ## Conclusion
 
-The traditional responsive method has no real benefit. And since Bricks doesn't support an all-in-one element, we decided to not support the traditional responsive method for flexibility and avoiding headache.
+The traditional responsive method has no real benefit. And since Bricks doesn't support an all-in-one element, we decided to choose flexibility and long-term compatibility with Bricks.
