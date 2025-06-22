@@ -25,6 +25,8 @@ You may ask why don't support CSS classes. The reasons are:
 * Performance: CSS classes require font stylesheet. Loading a whole stylesheet file of an icon font library (FontAwesome, Themify...) just to show some menu icons is not worth it. Inline SVGs are much more better for performance.
 * Customization: Better and easier to insert your own custom icons.
 
+**Make sure to use secure SVG code from reliable sources like [FontAwesome](https://fontawesome.com/icons), [Bootstrap Icons](https://icons.getbootstrap.com)**.
+
 ## 2. Edit Mortar Menu's Childless Menu Item
 
 When clicking on a Childless Menu Item, your screen may look like this:
