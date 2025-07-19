@@ -53,7 +53,7 @@ Some notes about this layout:
 Some notes about this layout:
 
 1. On the General control group, switch on "Keep Canvas Open While Editing" to keep the Off-Canvas open while editing.
-2. On the builder, to keep menu content editable, submenus are not paged. Submenus will be displayed as in an Off-Canvas Menu. Please check on the frontend for a correct layout.
+2. On the builder, to keep menu content editable, submenus are not paged. Submenus will be displayed as in an Off-Canvas Menu. Please check on the frontend for the real layout.
 
 # 5. Fullscreen Menu
 

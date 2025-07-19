@@ -20,13 +20,13 @@ After years of building navigation menus, below are what we have learned:
 
 **1. Maybe save time**
 
-If Desktop Menu and Mobile Menu have the **same content**, it does save you some minutes of copying elements.
+If Desktop Menu and Mobile Menu have the same content, it does save you some minutes of copying elements.
 
-If they **don't have the same content**, the time to show/hide elements based on breakpoints might not save your time.
+If they don't have the same content, the time to show/hide elements based on breakpoints might not save your time.
 
-**2. Less DOM output**
+**2. Less HTML output**
 
-Since a menu is rendered once, the DOM output is less than having two menus.
+Since a menu is rendered once, the HTML output is less than having two menus. But it's just some kilobytes anyway.
 
 People often misunderstand that there are less HTTP requests as well. It's not true. All modern browsers support [HTTP caching](https://developer.mozilla.org/en-US/docs/Web/HTTP/Caching). So, two menus having the same content will do the same amount of HTTP requests as one menu.
 
@@ -42,7 +42,7 @@ You may think of the Nav (Nestable) element. It works because the Off-Canvas lay
 
 For advanced menu layouts, CSS and JavaScript alone can't help transform a Desktop Menu into a Mobile Menu. The Paged layout for example. Sites such as [Adidas](https://adidas.com) and [Nike](https://adidas.com) still have to render two separate menus for Desktop and Mobile.
 
-TBH, it's possible to make it work. But, extra code to manipulate the DOM is risky for SEO and Accessibility.
+Honestly, it's possible. But, extra code to manipulate the DOM is risky for SEO and accessibility.
 
 **3. Massive amount of controls will confuse users**
 

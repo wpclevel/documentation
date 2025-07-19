@@ -22,26 +22,24 @@ The Items Wrapper is a container for top-level menu items:
 ![Mortar Menu - Items Wrapper]({{'/assets/images/mortar-menu--items-wrapper.png' | relative_url}})
 
 On the Content tab, there is a Source control with three options:
-1. Default - Menu items will be added directly on the builder
-2. Query Loop - Menu items will be queried from a query loop.
-3. WordPress Menu - Menu items will be fetched from a WordPress Menu.
-
-This element doesn't add any specific control to the Style tab.
+1. Default - to add menu items directly on the builder
+2. Query Loop - to fetch menu items from a Query Loop.
+3. WordPress Menu - to fetch menu items from a WordPress Menu.
 
 ## 2. Submenu
 
 ![Mortar Menu - Parent Menu Item]({{'/assets/images/submenu-element.png' | relative_url}})
 
-This element is a container for mega content or sub-level menu items. For more info, please refer to [Edit A Menu Item]({{ '/edit-a-menu-item/#3-edit-a-parent-menu-item' | relative_url }}).
+This element is a wrapper for mega content or sub-level menu items. For more info, please refer to [Edit A Menu Item]({{ '/edit-a-menu-item/#3-edit-a-parent-menu-item' | relative_url }}).
 
-## 3. Parent Menu Item
+## 3. Parent Item
 
 ![Mortar Menu - Parent Menu Item]({{'/assets/images/mortar-menu--parent-menu-item.png' | relative_url}})
 
-This element is to build a parent menu item. For more info, please refer to [Edit A Menu Item]({{ '/edit-a-menu-item' | relative_url }}).
+This element is to display a parent menu item. For more info, please refer to [Edit A Menu Item]({{ '/edit-a-menu-item' | relative_url }}).
 
-## 4. Childless Menu Item
+## 4. Childless Item
 
 ![Mortar Menu - Childless Menu Item]({{'/assets/images/mortar-menu--childless-menu-item.png' | relative_url}})
 
-This element is to build a childless menu item. For more info, please refer to [Edit A Menu Item]({{ '/edit-a-menu-item' | relative_url }}).
+This element is to display a childless menu item. For more info, please refer to [Edit A Menu Item]({{ '/edit-a-menu-item' | relative_url }}).
