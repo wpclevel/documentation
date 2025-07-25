@@ -26,7 +26,7 @@ If they don't have the same content, the time to show/hide elements based on bre
 
 **2. Less HTML output**
 
-Since a menu is rendered once, the HTML output is less than having two menus. But it's just some kilobytes anyway.
+For simple menu layouts like Dropdown or Off-Canvas, we don't need to render Mobile Menu separately. CSS & JS can help transform a Desktop Menu into a Mobile Menu. It may save some kilobytes of the HTML output.
 
 People often misunderstand that there are less HTTP requests as well. It's not true. All modern browsers support [HTTP caching](https://developer.mozilla.org/en-US/docs/Web/HTTP/Caching). So, two menus having the same content will do the same amount of HTTP requests as one menu.
 
@@ -36,13 +36,13 @@ People often misunderstand that there are less HTTP requests as well. It's not t
 
 Bricks builder doesn't support an all-in-one element. It is against Bricks' methodology.
 
-You may think of the Nav (Nestable) element. It works because the Off-Canvas layout is pretty simple.
+You may think of the Nav (Nestable) element. It works because the mobile menu of that element is pretty simple
 
 **2. Doesn't work with advanced menu layouts**
 
-For advanced menu layouts, CSS and JavaScript alone can't help transform a Desktop Menu into a Mobile Menu. The Paged layout for example. Sites such as [Adidas](https://adidas.com) and [Nike](https://adidas.com) still have to render two separate menus for Desktop and Mobile.
+For advanced menu layouts, CSS and JS alone can't help transform a Desktop Menu into a Mobile Menu. The Paged layout for example. Sites such as [Adidas](https://adidas.com) and [Nike](https://adidas.com) still have to render two separate menus for Desktop and Mobile.
 
-Honestly, it's possible. But, extra code to manipulate the DOM is risky for SEO and accessibility.
+Even if it's possible, extra code to manipulate the DOM is risky for SEO and accessibility.
 
 **3. Massive amount of controls will confuse users**
 
@@ -50,4 +50,4 @@ If controls of both Mobile Menu and Desktop Menu are in one element, the amount 
 
 ## Conclusion
 
-The traditional responsive method has no real benefit. And since Bricks doesn't support an all-in-one element, we decided to choose flexibility and long-term compatibility with Bricks.
+The traditional responsive method has more disadvantages than advantages. And since Bricks doesn't support an all-in-one element, we decided to choose flexibility and long-term compatibility with Bricks.
