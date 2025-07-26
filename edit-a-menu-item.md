@@ -21,15 +21,15 @@ For a native WordPress menu item, Mortar Menu supports the Mega Menu template fr
 
 ### Why SVG Icon only?
 
-You may ask why don't support CSS classes. The reasons are:
+You may ask why Mortar Menu doesn't support CSS classes. The reasons are:
 * Performance: CSS classes require font stylesheet. Loading a whole stylesheet file of an icon font library (FontAwesome, Themify...) just to show some menu icons is not worth it. Inline SVG is much more better for performance.
 * Customization: Better and easier to insert your own custom icons.
 
-**Make sure to use secure SVG code from reliable sources like [FontAwesome](https://fontawesome.com/icons), [Bootstrap Icons](https://icons.getbootstrap.com)**.
+**👋 Make sure to use secure SVG code from reliable sources like [FontAwesome](https://fontawesome.com/icons), [Bootstrap Icons](https://icons.getbootstrap.com)**.
 
 ## 2. Edit Mortar Menu's Childless Item
 
-When clicking on a Childless Menu Item, your screen may look like this:
+When clicking on a Childless Item, your screen may look like this:
 
 ![editing a childless menu item]({{ '/assets/images/edit-childless-menu-item.png' | relative_url }})
 
@@ -43,7 +43,7 @@ Besides the components of a Childless Item, a Parent Item supports Submenu:
 
 ![editing a parent menu item]({{ '/assets/images/editing-parent-item.png' | relative_url }})
 
-You can nest any elements inside the Submenu. **Make sure to enable Mega and add a Container first**:
+You can nest any elements inside the Submenu. **Make sure to enable Mega and add a Block or Container first**:
 
 ![editing a submenu]({{ '/assets/images/editing-submenu.png' | relative_url }})
 
@@ -53,5 +53,5 @@ Or even use the Query Loop to display custom menu items:
 
 Some notes when editing a Submenu:
 
-1. Make sure to enable Mega and wrap content inside the Container element when building a Mega Submenu. Else, it won't be rendered correctly.
+1. Make sure to enable Mega and wrap content inside the Block or Container element when building a Mega Submenu. Else, it won't be rendered correctly.
 2. To create a Normal Submenu, just add menu items into the Submenu element directly. No need to enable Mega or add a Container.
