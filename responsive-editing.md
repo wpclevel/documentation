@@ -32,19 +32,25 @@ People often misunderstand that there are less HTTP requests as well. It's not t
 
 ## The Cons of the traditional responsive method
 
-**1. Not well supported by Bricks**
+**1. Less freedom & flexibility**
+
+When a Mobile Menu is implicitly rendered along with a Desktop Menu, you can't control where it will be displayed.
+
+And since a Desktop Menu will be transformed into a Mobile Menu automatically, the layout of content on the Mobile Menu is likely hardcoded.
+
+**2. Not well supported by Bricks**
 
 Bricks builder doesn't support an all-in-one element. It is against Bricks' methodology.
 
 You may think of the Nav (Nestable) element. It works because the mobile menu of that element is pretty simple
 
-**2. Doesn't work with advanced menu layouts**
+**3. Doesn't work with advanced menu layouts**
 
 For advanced menu layouts, CSS and JS alone can't help transform a Desktop Menu into a Mobile Menu. The Paged layout for example. Sites such as [Adidas](https://adidas.com) and [Nike](https://adidas.com) still have to render two separate menus for Desktop and Mobile.
 
 Even if it's possible, extra code to manipulate the DOM is risky for SEO and accessibility.
 
-**3. Massive amount of controls will confuse users**
+**4. Massive amount of controls will confuse users**
 
 If controls of both Mobile Menu and Desktop Menu are in one element, the amount of controls for all menu layouts will be massive for users to handle.
 
